@@ -19,7 +19,7 @@ Alle onderdelen van de data-waardeketen<span class='noot'>[3]<span class='nootte
 </span></span> zie je in de afbeelding terugkomen en vallen binnen de scope van de visie ZoN. Kaders voor de verschillende onderdelen van deze waardeketen komen terug in deze handreiking.   
 
 <figure id='d6aBcBmBb'><img src='media/image1.png' alt='Afbeelding met tekst, schermopname, diagram, Plan' style='width: 100%;'></img>
-<figcaption>Figuur 1: Totaalopzet Zicht op Nederland </figcaption></figure>
+<figcaption>Totaalopzet Zicht op Nederland </figcaption></figure>
 
 
 ## Waarom dit document? {#093AACDB}

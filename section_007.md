@@ -1,5 +1,5 @@
 
-# Bijlage 3: <u>Actualisatieproces en missende en knellende kaders</u> {#3DC0631C}
+# <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a><u><a href='#3376B168'>4.2</a></u> {#3DC0631C}
 De informatie in deze bijlage is gericht op het Actualisatieproces rondom kaders. Als je geïnteresseerd bent in de inhoudelijke beschrijving van de kaders, is dit proces minder van belang.   
 
 De kaders voor Zicht op Nederland worden bijgehouden door Geonovum in opdracht van het GI-beraad. Daarvoor is het van belang om als ecosysteem actief te monitoren op de actuele lijst met kaders (<a href='#2A81DFAC'>6</a>) en daarbij tegelijkertijd melding te maken van knelpunten in deze kaders of kaders die ontbreken. Hiervoor is het volgende proces ingericht:  

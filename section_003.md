@@ -20,20 +20,19 @@ De leden van het GI-beraad zijn afzonderlijk in meer of mindere mate betrokken b
 ## Voortbouwen op bestaande kaders {#7CD6F1E4}
 Kadervorming vindt op veel verschillende plekken plaats. Het is een complex ecosysteem waarvan het van belang is om inzicht in te krijgen, maar ook afspraken te maken over hoe wij omgaan met de governance. Wie bepaalt welke standaarden relevant zijn voor Zicht op Nederland en waar dat dan gebeurt? Onderstaand schema laat een overzicht zien van het algemene uitgangspunt dat we voortbouwen op bestaande kaders, om een stapeling van regels te voorkomen:  
 
-<img src='media/image2.png' alt='Picture 1' style='width: 100%;'></img>
+<figure id='d6aCeBcBa'><img src='media/image2.png' alt='Picture 1' style='width: 100%;'></img>
+<figcaption>Gebruiken en beïnvloeden van kaders voor verticale en horizontale interoperabiliteit</figcaption></figure>
+
 
     
 De afbeelding laat externe kaders zien, dit zijn kaders die niet specifiek door en/of voor het ZoN-ecosysteem zijn gemaakt. We gebruiken de externe kaders op nationaal, Europees en mondiaal niveau daar waar relevant, maar we kunnen de externe kaders indien nodig ook beïnvloeden daar waar ze knellen. Daar waar kaders missen, sturen we aan op het vervaardigen van kaders, het liefst extern, maar als dat niet mogelijk is dan creëren we ‘interne’ kaders, kaders die specifiek door en/of voor het ZoN-ecosysteem zijn gemaakt.  
 
-Deze handreiking schetst een beeld van de kaders op meerdere niveaus. Zeker niet alle kaders hebben een even groot effect op de doelen van ZoN. In veel gevallen zijn de nationale kaders het relevantst. Zo zijn de ‘<a href='#'>pas toe en leg uit’-lijst</a><b><a href='#'> </a></b>van het Forum Standaardisatie en het <a href='#'>Federatief Datastelsel</a> bijvoorbeeld erg belangrijk. De nationale kaders zijn vaak wel gebaseerd op de kaders op de ‘hogere’ niveaus. Er staan op de ‘pas toe en leg uit’-lijst verschillende Europese standaarden. Het Federatief Datastelsel heeft ook een relatie met Europese ontwikkelingen.     
+Deze handreiking schetst een beeld van de kaders op meerdere niveaus. Zeker niet alle kaders hebben een even groot effect op de doelen van ZoN. In veel gevallen zijn de nationale kaders het relevantst. Zo zijn de <a href='#'>pas toe en leg uit’-lijst </a>van het Forum Standaardisatie en het <a href='#'>Federatief Datastelsel</a> bijvoorbeeld erg belangrijk. De nationale kaders zijn vaak wel gebaseerd op de kaders op de ‘hogere’ niveaus. Er staan op de ‘pas toe en leg uit’-lijst verschillende Europese standaarden. Het Federatief Datastelsel heeft ook een relatie met Europese ontwikkelingen.     
 Onderstaande figuur geeft een samenhangend beeld van de belangrijkste Europese en nationale ontwikkelingen die de basis vormen voor de kaders in deze handreiking. Het geeft aan wat de plek is van het ZoN-ecosysteem en welke ontwikkelingen en kaders beïnvloed en gebruikt kunnen worden.  
 
-<img src='media/image3.png' alt='Picture 26' style='width: 100%;'></img>
--406515213649<div class='textbox'><p class='space-after' id='17A8E2C1'>Figuur 3: Globale samenhang Zicht op Nederland en Europa</p></div>
+<figure id='d6aCeBnBb'><img src='media/image3.png' alt='Picture 26' style='width: 100%;'></img>
+<figcaption>Globale samenhang Zicht op Nederland en Europa</figcaption></figure>
 
-<div class='textbox'><p class='space-after' id='17A8E2C1'>Figuur 3: Globale samenhang Zicht op Nederland en Europa</p></div>
-
-  
 
 De afbeelding laat zien dat veel programma’s met elkaar samenhangen en dat het op het gebied van kaders van belang is te monitoren wat de ontwikkelingen zijn.   
 Zo verplicht Europese regelgeving (HVD) tot publicatie van (ruimtelijke) data zodat deze beschikbaar komen voor de Common European Dataspaces, waaronder de Green Deal Data Space en de Data Space voor Smart Cities & Communities (deze data spaces worden gerealiseerd op Europees niveau). De ruimtelijke data in deze dataspaces kunnen worden gebruikt voor de toepassing van de data voor ruimtelijke vraagstukken (bijvoorbeeld door het Europees consortium voor Local Digital Twins).   

@@ -1,5 +1,5 @@
 
-# Bijlage 2: Lijst met relevante kaders {#2A81DFAC}
+# <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#2A81DFAC}
 Zoals in hoofdstuk 1 aangegeven, is deze handreiking gebaseerd op een lijst met relevante kaders. Deze lijst kan je hier raadplegen: <a href='https://github.com/Geonovum/zon-kaderstelling/raw/main/LijstKadersZoN-2026_v1.1.zip' target='_blank'>Lijst met kaders</a>.  
 
 De kaders in de lijst zijn op verschillende manieren geclassificeerd, deze classificaties komen ook terug bij de afbeeldingen en bespreking van de kaders in hoofdstuk <a href='#4DEAF5A5'>4</a>.   
