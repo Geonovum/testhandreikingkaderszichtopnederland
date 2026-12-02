@@ -1,5 +1,5 @@
 
-# <a href='#3376B168'>4.2</a> {#052C896F}
+# Bijlage 5: Leeswijzer {#052C896F}
 Hieronder is per hoofdstuk aangegeven waarvoor het bedoeld is.  
 
 <b>Hoofdstuk 2 – Wat is Zicht op Nederland en wat kan ik met dit document?</b>  

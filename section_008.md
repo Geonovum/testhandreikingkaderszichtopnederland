@@ -1,5 +1,5 @@
 
-# <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#561A4494}
+# Bijlage 4: Wijzigingsoverzicht {#561A4494}
 In de onderstaande tabel vind je het wijzigingsoverzicht van de handreiking kaders. Op dit moment zijn alleen de wijzigingen van versie 1.1 zichtbaar. Bij volgende wijzigingen worden die aan de tabel toegevoegd.   
 <table id='d6aHbC' style='width: 100%;'><colgroup><col id='col1-d6aHbC' style='width: 19.0020634027387%;'>
 <col id='col2-d6aHbC' style='width: 23.550928531232415%;'>

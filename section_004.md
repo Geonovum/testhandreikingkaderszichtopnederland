@@ -10,44 +10,39 @@ Voor de bespreking van de relevante kaders in deze handreiking zijn de kaders in
 Voor al deze typen kaders kan er sprake zijn van juridische verplichtingen die voortkomen uit gerelateerde wetgeving, zoals onderstaande afbeelding ook laat zien:  
 <img src='media/image4.png' alt='Picture 4' style='width: 100%;'></img>
 
-center148273<div class='textbox'><p class='space-after' id='2939A9E0'>Figuur 1: Indeling van de kaders</p></div>
+center148273<div class='textbox'><p class='space-after' id='2939A9E0'>Figuur : Indeling van de kaders</p></div>
 
-<div class='textbox'><p class='space-after' id='2939A9E0'>Figuur 1: Indeling van de kaders</p></div>
+<div class='textbox'><p class='space-after' id='2939A9E0'>Figuur : Indeling van de kaders</p></div>
 
   
 
 De juridische INSPIRE richtlijn bevat bijvoorbeeld ook technische aspecten en ook verplichtingen over rollen en verantwoordelijkheden (governance). Of er kan sprake zijn van een wet (bv. de DGA) die een governance organisatie instelt (de European Data Innovation Board). Ethische principes komen ook voor in wetgeving, zoals in de AVG. Maar ethiek gaat verder dan alleen wat moet, maar ook over wat is passend en proportioneel in een bepaalde context. 
 De juridische kaders (wetgeving) worden apart besproken in paragraaf <a href='#3376B168'>4.2</a> (en in <b><a href='#'>Fout! Verwijzingsbron niet gevonden.</a></b>). In veel gevallen hebben ze wel een relatie met de ethische, governance en technische kaders die in de daarop volgende paragrafen aan bod komen. De technische, ethische en governance afspraken die volgen uit de wetgeving (bv. de technische aspecten van INSPIRE) komen in de paragrafen met ethische, governance en technische kaders aan bod (paragrafen 3.2 tot en met 3.4).  
-Dit leidt tot de volgende indeling:  
 
-### <a href='#3376B168'>4.2</a> {#1AD95811}
-<a href='#3376B168'>4.2</a>  
-<figure id='d6aDbCbBbA'><img src='media/image5.png' alt='Picture 6' style='width: 100%;'></img>
-<figcaption><a href='#3376B168'>4.2</a></figcaption></figure>
+<b>Opbouw van de paragrafen</b>  
+
+In elke paragraaf is er een afbeelding opgenomen die de relatie tussen de kaders weergeeft. In elke afbeelding is een legenda opgenomen die uitlegt wat de onderdelen van de afbeeldingen betekenen. In de onderstaande legenda is aangegeven welke symbolen voorkomen:  
+
+<figure id='d6aDbBafAa'><img src='media/image5.png' alt='Picture 2' style='width: 100%;'></img>
+<figcaption>Legenda</figcaption></figure>
 
 
-<ul><li><u><a href='#3376B168'>4.2</a></u><a href='#3376B168'>4.2</a></li>
-<li><u><a href='#3376B168'>4.2</a></u><a href='#3376B168'>4.2</a></li>
-<li><u><a href='#3376B168'>4.2</a></u><a href='#3376B168'>4.2</a><b><a href='#3376B168'>4.2</a></b><a href='#3376B168'>4.2</a></li>
-<li><u><a href='#3376B168'>4.2</a></u><a href='#3376B168'>4.2</a></li>
-<li><u><a href='#3376B168'>4.2</a></u><a href='#3376B168'>4.2</a><b><a href='#3376B168'>4.2</a></b><a href='#3376B168'>4.2</a><b><a href='#3376B168'>4.2</a></b><a href='#3376B168'>4.2</a></li>
-<li><u><a href='#3376B168'>4.2</a></u><a href='#3376B168'>4.2</a><b><a href='#3376B168'>4.2</a></b><a href='#3376B168'>4.2</a><b><a href='#3376B168'>4.2</a></b><a href='#3376B168'>4.2</a><b><a href='#3376B168'>4.2</a></b><a href='#3376B168'>4.2</a></li>
-<li><u><a href='#3376B168'>4.2</a></u><a href='#3376B168'>4.2</a></li>
-<li><u><a href='#3376B168'>4.2</a></u><a href='#3376B168'>4.2</a></li>
-<li><u><a href='#3376B168'>4.2</a></u><a href='#3376B168'>4.2</a></li>
-<li><u><a href='#3376B168'>4.2</a></u><a href='#3376B168'>4.2</a></li>
-<li><u><a href='#3376B168'>4.2</a></u><a href='#3376B168'>4.2</a></li>
-</ul>
-<a href='#3376B168'>4.2</a>  
-<a href='#3376B168'>4.2</a>  
-<ul><li><a href='#3376B168'>4.2</a></li>
-<li>Paragraaf 3.2 <a href='#1C540187'>4.3</a></li>
-<li>Paragraaf 3.3 <a href='#7309C27F'>4.4</a></li>
-<li>Paragraaf 3.4 <a href='#1DF74C07'>4.5</a></li>
-<li><b><a href='#'>Fout! Verwijzingsbron niet gevonden.</a></b>: Kaders in het kader van informatiebeveiliging, privacy en elektronische identificatie (onderdeel juridische kaders) </li>
-</ul>
+-    <u>Doel:</u> In de afbeeldingen zijn doelen te zien, dit zijn de algemene doelen die de achterliggende gedachten van de kaders tonen: waarvoor bestaan deze kaders? Deze doelen zijn niet gerelateerd aan een specifiek kader, maar geven een beeld van waar de verschillende typen kaders (governance, ethische kaders etc.) over gaan en wat ze proberen te bereiken.  
+-    <u>Kaders:</u> Dit zijn ethische, governance en technische kaders die relevant zijn voor ZoN. De juridische kaders (wetgeving) vallen hier niet onder.   
+-    <u>Wetgeving:</u> Alle juridische kaders zijn in de afbeeldingen zichtbaar als wetgeving, deze kaders komen in paragraaf 3.1 en in Bijlage 1 <a href='#76B432B7'>Bijlage 1</a>  <a href='#76B432B7'>Bijlage 1</a> aan bod.  
+-    <u>Kader/wetgeving in ontwikkeling:</u> Niet alle kaders in deze handreiking zijn al helemaal klaar en vastgesteld. De streepjeslijn en de transparante kleur geven aan dat het kader nog in ontwikkeling is. Dit zijn kaders waar beïnvloeding in veel gevallen mogelijk is.  
+-    <u>Directe beïnvloeding door GI-beraad:</u> De kaders waar de afbeelding van ZoN zichtbaar is, zijn de kaders waar directe beïnvloeding mogelijk is. ZoN zit hier al aan tafel en denkt mee.   
+-    <u>Mogelijke beïnvloeding door GI-beraad:</u> De wetgeving die is gemarkeerd met een meerkleurige (onderbroken) rand, is een kader dat dicht bij het GI-beraad staat en waar beïnvloeding mogelijk is en nuttig kan zijn. ZoN zit hier nog niet aan tafel. Maar kan bijvoorbeeld bij een nieuwe versie van een bepaalde wet, of in verband met knellende wetgeving, wel aan tafel komen en meedenken met voorstellen tot aanpassingen.  
+-    <u>Implementatie van:</u> De rode pijl met streepjes geeft aan dat een kader een implementatie is van een ander kader. Het gaat hier bijvoorbeeld om de nationale implementatie van een Europese wet- en regelgeving.   
+-    <u>Onderdeel van:</u> De groene pijl geeft aan dat een kader onderdeel is van een ander kader. Het ene kader is dus opgenomen in het andere kader. Dit komt o.a. veel voor bij de technische standaarden, waarbij standaarden onderdeel zijn van het Raamwerk Geo-standaarden bijvoorbeeld.  
+-    <u>Selectie van:</u> De blauwe pijl geeft aan dat een onderdeel van een kader voorkomt in een ander kader. Deze pijl komt niet vaak voor (1 keer).   
+-    <u>Gerelateerd:</u> De dunne streepjeslijn gerelateerd geeft aan dat een kader een relatie heeft met een ander kader. Dit kan bijvoorbeeld gaan over dat de kaders op elkaar voortbouwen, of over hetzelfde onderwerp gaan. Dit is een minder ‘sterke’ relatie dan de bovengenoemde pijlen.   
+-    <u>Basis voor:</u> De grijze pijl basis voor komt alleen voor bij de ethische kaders in paragraaf 3.2. Aangezien m.b.t. ethische kaders het lastig is directe relaties aan te geven, geeft de pijl basis voor aan dat een kader input is geweest voor een ander kader. Zonder dit nader te specificeren.  
 
-## <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#3376B168}
+In de afbeelding zijn de verschillende niveaus zichtbaar (mondiaal, Europees, nationaal en geo-specifiek). Soms zijn de kaders ook per onderwerp ingedeeld. De indeling van paragrafen is op basis van deze categorisering gebaseerd.   
+Bij elk kader is een link in de tekst opgenomen met meer informatie over het betreffende kader. Vaak is deze link opgenomen als een kader voor het eerst genoemd wordt. Deze handreiking vormt zo een ingang naar de relevante informatie over de kaders.   
+
+## Juridische kaders  {#3376B168}
 <b>Waar gaat deze paragraaf over?</b>  
 In deze paragraaf komen de juridische kaders aan bod die de context laten zien waarin ZoN acteert: dit zijn de wetten, verordeningen en richtlijnen.   
 Een deel van de juridische wetgeving bevat aspecten die gelinkt zijn aan de ethische, governance en juridische kaders in paragrafen <a href='#1C540187'>4.3</a>, <a href='#7309C27F'>4.4</a> en <a href='#1DF74C07'>4.5</a>. (bv. technische INSPIRE standaarden), in dit geval zijn die aspecten bij de betreffende kaders (in dit geval technische kaders) toegelicht.   
@@ -63,9 +58,9 @@ In de afbeelding hieronder staat een overzicht van de samenhang van de relevante
 
    
 
--496570102235<div class='textbox'><p class='space-after' id='48F74F86'>Figuur 2: Samenhang van de relevante wetgeving</p></div>
+-496570102235<div class='textbox'><p class='space-after' id='48F74F86'>Figuur : Samenhang van de relevante wetgeving</p></div>
 
-<div class='textbox'><p class='space-after' id='48F74F86'>Figuur 2: Samenhang van de relevante wetgeving</p></div>
+<div class='textbox'><p class='space-after' id='48F74F86'>Figuur : Samenhang van de relevante wetgeving</p></div>
 
   
 
@@ -73,17 +68,17 @@ In de afbeelding hieronder staat een overzicht van de samenhang van de relevante
 Je ziet dat Europese wetgeving in veel gevallen is omgezet naar Nederlandse wetgeving. Sommige kaders, zoals de Europese richtlijnen (de Open Data Directive bijvoorbeeld), hebben geen directe werking in Nederland. Een nationale wet is nodig om hierin te voorzien. Deze kaders komen bij de Nederlandse wetgeving in paragraaf <a href='#227EA1DD'>4.2.2</a> aan bod.   
 De Europese verordeningen hebben directe werkingskracht in Nederland, zoals de Data Act. Een implementatiewet is vaak wel vastgesteld ten behoeve van de concrete nationale invulling. Ook zonder de implementatiewetten hebben de verordeningen echter werking in Nederland. Deze nationale implementatiewetten worden kort benoemd bij de bespreking van de Europese kaders en komen niet apart aan bod bij de Nederlandse kaders.  
 Verder valt op dat ZoN met name invloed uitoefent op de geo-specifieke kaders.   
-De Europese kaders in het figuur zijn in ontwikkeling vanwege de <b><a href='#'>Omnibus wetgeving</a></b>  
+De Europese kaders in het figuur zijn in ontwikkeling vanwege de Omnibus  <b><a href='#'>Omnibus wetgeving</a></b>  
 <u>. </u>Totdat deze wijzigingen zijn vastgesteld en van toepassing worden, blijft de huidige wetgeving (DGA, ODD, DA) leidend. Alleen de wijzigingen in de AI Act (Digital Omnibus on AI) zijn al in werking getreden.   
 
-### <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#0BC81A8E}
+### Europese wetgeving  {#0BC81A8E}
 De geopolitieke proposities van de EU zijn vastgelegd in het <b>EU Digital Compass</b> en de <b>EU Digital Rights and Principles. </b>Dit zijn geen juridische kaders en ze zijn daarom toegelicht bij de ethische kaders, zie paragraaf <a href='#4DA1CBAC'>4.3.2.1</a>. De proposities zijn echter wel uitgewerkt in verschillende juridische kaders en strategieën. <br/>
 Twee Europese strategieën zijn gebaseerd op de proposities: de <b>Europese Digitale Strategie</b> en de <b>Europese Data Strategie</b>. De Europese Digitale Strategie reguleert en stimuleert de digitale transformatie in de EU. De Europese Data Strategie streeft naar een eenheidsmarkt voor het hergebruik van data, om de datasoevereiniteit van de EU te versterken. Voor meer informatie kan je de <a href='https://docs.geostandaarden.nl/eu/handreiking-EU-informatie/' target='_blank'>Handreiking EU Informatie m.b.t. digitale en data-strategie</a> raadplegen. Deze strategieën omvatten verschillende juridische kaders, die in de onderstaande paragrafen zijn toegelicht.  
 
-#### <a href='#3376B168'>4.2</a> {#63F1E53B}
+#### Europese Data Strategie: DGA en DA {#63F1E53B}
 Binnen de Europese Data Strategie spelen verschillende juridische kaders een belangrijke rol: <b>de Data Governance Act</b> (DGA), de <b>Data Act</b> (DA), de <b>Open Data Directive</b> (ODD) en <b>High Value Data</b> (HVD). Daarnaast wordt de opbouw van een <b>wetgevend raamwerk voor de Common European Data Spaces</b> ook vaak als onderdeel van de Data Strategie beschouwd, om uiteindelijk te komen tot een Europese eenheidsmarkt voor data.   
 
-De <b>DGA</b> heeft tot doel meer gegevens, met name beschermde gegevens, beschikbaar te stellen voor hergebruik. Dit wordt onder andere gerealiseerd door het reguleren van databemiddelingsdiensten (hoofdstuk 3 in de DGA) en het aanmoedigen van het delen van gegevens voor altruïstische doeleinden (hoofdstuk 4). Ook stelt hoofdstuk 6 van de DGA een European Data Innovation Board (EDIB) in (zie <i><a href='#'>Tabel 1</a></i>  Tabel 1   <a href='#d6aDeBz'>Tabel 2</a> ).   
+De <b>DGA</b> heeft tot doel meer gegevens, met name beschermde gegevens, beschikbaar te stellen voor hergebruik. Dit wordt onder andere gerealiseerd door het reguleren van databemiddelingsdiensten (hoofdstuk 3 in de DGA) en het aanmoedigen van het delen van gegevens voor altruïstische doeleinden (hoofdstuk 4). Ook stelt hoofdstuk 6 van de DGA een European Data Innovation Board (EDIB) in (zie <i><a href='#'>Tabel 1</a></i>  Tabel 1   <a href='#d6aDeBz'>Tabel 2</a>  <a href='#d6aDeBz'>Tabel 2</a> ).   
 Hoofdstuk 2 van de DGA bevat voorwaarden voor het hergebruik van overheidsgegevens die niet als open data beschikbaar kunnen worden gesteld op grond van de <b>Open Data Directive </b>(ODD) (paragraaf <a href='#7615FD0B'>4.2.1.2</a>). Dit betreffen bijvoorbeeld overheidsgegevens waarop commerciële of statistische vertrouwelijkheid rust, maar ook persoonsgegevens die onder <b>GDPR </b>vallen (<a href='#'>B1.3 </a>).   
 De DGA creëert zelf geen recht op hergebruik.  
 
@@ -99,7 +94,7 @@ De DA heeft directe werking in Nederland en is in september 2025 volledig in wer
 
 Al met al zijn de <b>DGA</b> en <b>DA </b>beide gericht op het delen en hergebruik van data, maar ze hebben wel een andere focus. De DGA richt zich op de governance en mechanismen voor datadeling, gericht op vertrouwen en hergebruik van met name overheidsdata. De DA richt zich op data gegenereerd door (vaak private) diensten en is daardoor meer gericht op bedrijven en gebruikers. Met aandacht voor economische aspecten, contracten, rechten en plichten. Er worden verschillende kaders en standaarden ontwikkeld die helpen met de implementatie van de DA en DGA, zie <u></u><u></u><span style='color: #3C3C3C;'><a href='#'>Standaarden rondom de Data Governance Act en de Data Act </a></span><span style='color: #3C3C3C;'></span>  
 
-#### <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#7615FD0B}
+#### Europese Data Strategie: Inwinnen en delen van data   {#7615FD0B}
 Waar de DGA en DA zich in het algemeen richten op het vergroten van data voor hergebruik en zo alle aspecten van de data-waardeketen raken. Zijn de kaders in deze paragraaf gericht op het inwinnen en delen van data. Deze kaders zijn grofweg op te delen in twee onderdelen: kaders over het functioneren en opzetten van dataspaces en kaders die gerelateerd zijn aan het (her)gebruiken, delen en openbaar maken van data die de dataspaces vullen. De <b>Open Data Directive</b> (ODD), <b>High Value Data</b> (HVD) en <b>INSPIRE </b>zijn kaders die met name gericht zijn op het uitwisselen en openbaar maken van data op Europees niveau.   
 
 De <b>ODD</b> stelt regels over hoe overheden open overheidsdata beschikbaar moeten stellen (zonder in te gaan op welke specifieke gegevens dit betreffen). De ODD stelt bijvoorbeeld regels over het beschikbaar stellen van data in open, machine-leesbare formaten, het aanleveren van metadata en beschikbaarstelling van data via API's. De ODD heeft als doel een eerlijke datamarkt te creëren met transparantie. Zoals uit paragraaf <a href='#63F1E53B'>4.2.1.1</a> blijkt, is er een relatie met de <b>DGA</b>: de DGA richt zich op data die niet onder de ODD valt. De ODD is een Europese richtlijn die omgezet moet worden in Nederlandse wetgeving. De Nederlandse <b>Wet implementatie open data richtlijn, </b>onderdeel van de<b> Wet hergebruik van Overheidsinformatie </b>(zie paragraaf <a href='#548A6387'>4.2.2.2</a>), is de plek waar deze richtlijn is omgezet.   
@@ -118,7 +113,7 @@ Naast de regels over het openbaar maken en delen van data, heeft de EU regels ge
 De EU heeft een <a href='https://digital-strategy.ec.europa.eu/en/policies/data-spaces' target='_blank'>wetgevend raamwerk</a> opgezet voor de ontwikkeling van de gemeenschappelijke Europese dataspace. Hier vallen een grote verscheidenheid aan programma's en beleidskaders onder. Op dit moment wordt er binnen 14 sectoren gewerkt aan een dataspace. In paragraaf <a href='#64EAC998'>4.4.1</a> komen de governance afspraken over twee van deze sectorale dataspaces aan bod: de DS4SSCC en Green Deal Dataspace. Vanuit het perspectief van het GI-beraad zijn deze dataspaces van belang. Binnen het wetgevende raamwerk zijn er verschillende governance kaders (zoals ondersteuning door het Data Spaces Support Center, zie <i><a href='#'>Tabel 1</a></i>) en technische kaders (zoals de technische blauwdruk voor Europese dataspaces, zie <a href='#2D393314'>4.5.1</a>) ontwikkeld die het organiseren van de dataspaces ondersteunen. <br/>
 De dataspace wordt gevoed door de data uit bijvoorbeeld <b>HVD</b> en <b>INSPIRE</b>. Geonovum heeft een <a href='https://docs.geostandaarden.nl/eu/VerkenningDataspaces/' target='_blank'>Verkenning dataspaces</a> gepubliceerd waarin wordt toegelicht wat een dataspace in het algemeen inhoudt.  
 
-#### <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#3B6C33C3}
+#### Europese Digitale Strategie  {#3B6C33C3}
 De<b> EU Digital Markets Act</b> (DMA), de <b>EU Digital Services Act</b> (DSA) en de <b>AI Act</b> zijn belangrijke juridische kaders die de kern vormen van de Europese Digitale strategie. Deze verordeningen raken alle onderdelen van de data-waardeketen en bevatten een breed scala aan regels over digitale markten, platforms en nieuwe technologieën. Het algemene doel dat terugkomt, is het creëren van een level playing field. De DMA, DSA en AI Act hebben directe werking in Nederland, waardoor de verordeningen niet omgezet hoeven te worden in nationale wetgeving. Toch zijn (of komen) er implementatiewetten, die de bevoegde autoriteiten aanwijzen.  
 
 De <a href='https://digital-markets-act.ec.europa.eu/index_en' target='_blank'><b>DMA</b></a> heeft als doel het creëren van gelijke kansen en het stimuleren van eerlijke concurrentie tussen marktpartijen. In het bijzonder worden regels gesteld voor zogenoemde 'gatekeepers', dit zijn grote digitale platformen met een dominante positie (zoals Apple, Booking en Microsoft) die door de Europese Commissie zijn aangewezen. De DMA definieert gatekeepers en stelt zowel verplichtingen als verboden gedragingen voor deze gatekeepers vast. De DMA legt gatekeepers bijvoorbeeld de verplichting op om interoperabiliteit te stimuleren, met als doel derde partijen in staat te stellen hun diensten te koppelen aan die van de gatekeeper. Ook moeten partijen toegang kunnen krijgen tot de data die zij zelf genereren via het platform van de gatekeeper. ZoN is zelf geen gatekeeper en heeft dan ook beperkt met deze verordening te maken. ZoN is echter nog wel afhankelijk van deze grote digitale platformen. <br/>
@@ -164,7 +159,7 @@ De voorgestelde vereenvoudiging van de INSPIRE-richtlijn binnen de Milieu Omnibu
 </table>
 
 
-#### <a href='#3376B168'>4.2</a> {#6695FF30}
+#### Interoperabiliteit  {#6695FF30}
 Ook is er een Europese wet gericht op interoperabiliteit van digitale overheidsdiensten: de <b>Interoperable Europe Act</b> (<b>IEA</b>). Deze wet is onderdeel van <a href='https://digital-strategy.ec.europa.eu/nl/news/interoperable-europe-act-enters-force-better-connected-public-services-people-and-businesses' target='_blank'>het Digitale decade programma van de EU</a> en is wel gerelateerd aan het functioneren van een Europese digitale strategie, maar staat hier grotendeels los van.   
 
 De <a href='https://www.digitaleoverheid.nl/overzicht-van-alle-onderwerpen/europa/europese-wet-en-regelgeving/interoperable-europe-act/' target='_blank'><b>Interoperable Europe Act</b></a><b> </b>heeft als doel de digitale dienstverlening tussen overheidsorganisaties over de Europese grenzen heen te verbeteren, zodat het makkelijk wordt voor burgers om internationale online diensten te gebruiken. Dit wordt gerealiseerd door verplichte interoperabiliteitsbeoordelingen.<br/>
@@ -173,10 +168,10 @@ Publieke organisaties moeten zo'n beoordeling uitvoeren wanneer zij nieuwe of ge
 De wet stelt verder het <b>Interoperable Europe Board</b> in, (zie <i><a href='#'>Tabel 1</a></i>). Een onderdeel van de wet is dat het delen van bestaande softwareoplossingen wordt gestimuleerd, o.a. d.m.v. het Interoperable Europe portal. <br/>
 De IEA is een Europese verordening en is rechtstreeks van toepassing. In Nederland is de Directie Digitale Overheid van het ministerie van BZK aangewezen als Nationaal Bevoegde Autoriteit.  
 
-### <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#227EA1DD}
+### Nederlandse wetgeving  {#227EA1DD}
 Op nationaal niveau spelen drie soorten juridische kaders een rol: specifieke wetgeving die taken toewijst aan organisaties, wetgeving gerelateerd aan het delen van data (in sommige gevallen is dit een implementatie van de Europese wetgeving) en geo-specifieke wetgeving.  
 
-#### <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#5BBB3A74}
+#### Specifieke governance wetgeving  {#5BBB3A74}
 Op nationaal niveau spelen verschillende instellingswetten een rol in het kader van ZoN. Deze wetten kennen specifieke organisaties taken toe. Hierdoor zijn de betreffende organisaties wettelijk bevoegd taken uit te voeren. De wijze waarop de taken uitgevoerd moeten worden verschilt per organisatie en volgt niet altijd rechtstreeks uit de instellingswet.  
 
 De <a href='https://wetten.overheid.nl/BWBR0015926/' target='_blank'><b>CBS wet</b></a> regelt de taken en positie van het Centraal Bureau voor de Statistiek (<a href='https://www.cbs.nl/nl-nl/over-ons' target='_blank'>CBS</a>). Onder andere dat het CBS de statistieken van Nederland verzamelt, bewerkt, analyseert, beheert en openbaar maakt. Ook heeft het CBS de taak statistische informatie te leveren door middel van onderzoek, voor de beleidsvorming, het bedrijfsleven en de wetenschap. Kwaliteit, onafhankelijkheid en betrouwbaarheid staan hierbij centraal.   
@@ -185,7 +180,7 @@ De <a href='https://wetten.overheid.nl/BWBR0003906/' target='_blank'><b>TNO </b>
 </span></span></b>. <br/>
 Er zijn nog meer organisaties die dit soort taken toegewezen krijgen en een rol spelen in het gebruik van data. In paragraaf <a href='#55AF181D'>4.2.2.3</a> komen nog organisaties die een rol hebben met betrekking tot de geo-basisregistraties aan bod.  
 
-#### <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#548A6387}
+#### Nederlandse wetgeving in het kader van data delen  {#548A6387}
 Naast deze algemene kaders, zijn er op nationaal niveau kaders die specifiek gaan over het hergebruik en delen van data. Dit zijn de <b>Wet hergebruik overheidsinformatie</b> (Who) met daarin de <b>Wet implementatie open data richtlijn</b>, de <b>Wet open overheid</b> (Woo), de <b>Archiefwet </b>en<b> </b>de<b> Wet Markt en Overheid</b>.  
 
 De <a href='https://wetten.overheid.nl/BWBR0036795/' target='_blank'><b>Wet hergebruik overheidsinformatie</b></a> bevat regels voor het beschikbaar stellen van openbare overheidsinformatie voor hergebruik. Overheidsinformatie kan op verzoek of actief voor hergebruik beschikbaar worden gesteld. Daarbij moet de informatie, voor zover mogelijk en passend, vindbaar, toegankelijk en in een open en machineleesbaar formaat beschikbaar zijn. De<b> </b><a href='https://wetgevingskalender.overheid.nl/Regeling/WGK009986' target='_blank'><b>Wet implementatie </b><b>open</b><b> data richtlijn</b></a> heeft de Who gewijzigd<span class='noot'>[8]<span class='noottekst'> De Wet implementatie Open data richtlijn wijzigt ook de Archiefwet, Woo en Kadasterwet, dit zijn kleine wijzigingen (met name m.b.t. verwijzingen). De Who is de wet waar de wet in is verwerkt.<br/>
@@ -211,7 +206,7 @@ De wet is op dit moment onderdeel van de Mededingingswet<span class='noot'>[10]<
 </span></span> en wordt gehandhaafd door de ACM. Er is een <a href='https://www.rijksoverheid.nl/onderwerpen/mededinging/documenten/richtlijnen/2012/07/05/handreiking-markt-en-overheid' target='_blank'>handreiking</a> opgesteld om te bepalen of de wet van toepassing is. De relatie markt en overheid komt ook terug in de nog in ontwikkeling zijnde <b></b><b></b><a href='#'>Samenwerkingsprincipes voor publiek-private samenwerking</a>  
 <b></b>.  
 
-#### <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#55AF181D}
+#### Geo-specifieke wetgeving  {#55AF181D}
 De INSPIRE richtlijn (paragraaf <a href='#7615FD0B'>4.2.1.2</a>) is omgezet in nationale wetgeving. De <a href='https://wetten.overheid.nl/BWBR0026158/2025-02-12' target='_blank'><b>Nede</b><b>r</b><b>landse Implementatiewet INSPIRE</b></a> is de wet waar de juridische implementatie is geregeld. De wet richt zich ook op het hergebruik en delen van data. De wet verankert de INSPIRE verplichtingen juridisch in Nederland. En legt onder meer verantwoordelijkheden vast en werkt bepaalde verplichtingen voor Nederlandse bestuursorganen nader uit. De inhoudelijke basis wordt gevormd door de INSPIRE-richtlijn en de bijbehorende Europese uitvoeringsregels. INSPIRE wordt op Europees niveau herzien, dit zal mogelijk ook leiden tot wijzigingen in de Nederlandse implementatiewet (zie paragraaf <a href='#7615FD0B'>4.2.1.2</a>). De gegevens van de <b>basisregistraties</b> vallen ook deels onder het bereik van implementatiewet INSPIRE<span class='noot'>[11]<span class='noottekst'> De gronden waarvoor de beschikbaarstelling van gegevens uit de basisregistraties kunnen worden beperkt, volgen bijvoorbeeld de gronden uit de implementatiewet INSPIRE. <br/>
 </span></span>.  
 
@@ -224,7 +219,7 @@ Per basisregistratie is bij wet vastgesteld wat het doel, het werkingsgebied van
 De <a href='https://wetten.overheid.nl/BWBR0037885/' target='_blank'><b>Omgevingswet</b></a><span class='noot'>[12]<span class='noottekst'> Sectorale kaders vallen eigenlijk buiten de scope van deze handreiking. De Omgevingswet heeft echter een sterke relatie met de fysieke leefomgeving en is vanwege de relevantie voor ZoN in de handreiking opgenomen.<br/>
 </span></span> is ook een belangrijk geo-specifiek kader. De Omgevingswet verplicht bevoegde gezagen om de voor hen voorgeschreven omgevingsdocumenten op te stellen en te publiceren. Publicatie vindt plaats via de Landelijke voorziening bekendmaken en beschikbaar stellen, waarna de documenten ook via het Digitaal Stelsel Omgevingswet (DSO) beschikbaar komen. De Omgevingswet is o.a. gericht op de digitalisering van regelgeving en koppelt deze gegevens aan een locatie. Het is een voorbeeld van een domein, in dit geval van ruimtelijke ordening, waarbij een digitaal stelsel is opgericht met verschillende verplicht toe te passen technische standaarden. Het is een fundamenteel voorbeeld van hoe er door middel van een geografisch aspect en een digitaal stelsel aan maatschappelijke opgaven wordt gewerkt.  
 
-## <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#1C540187}
+## Ethische kaders  {#1C540187}
 <b>Waar gaat deze paragraaf over?</b>  
 In deze paragraaf komen de ethische kaders aan bod. Veel van de kaders in deze handreiking zijn gericht op hergebruik en openheid van data. Bij de ethische kaders is er juist ook aandacht voor de risico’s van datagebruik. Ethische kaders gaan over wat moreel het juiste is en zijn kaders die bijdragen aan het waarborgen van publieke waarden en mensenrechten bij het gebruik van data. Ethische kaders zijn niet verplichtend en schrijven geen specifieke regels voor. De principes en uitgangspunten van de ethische kaders komen wel sterk terug in wetgeving en andere kaders.
 Het voldoen aan de juridische verplichtingen betekent echter niet dat het gebruiken van data ethisch is. De ethische kaders gaan vaak verder dan de wet, bijvoorbeeld waar het gaat om rechtvaardigheid, proportionaliteit en bescherming van kwetsbare groepen.  
@@ -239,9 +234,9 @@ In de afbeelding hieronder staat een overzicht van de samenhang van de relevante
 
 <img src='media/image7.png' alt='Picture 91' style='width: 100%;'></img>
 
--496570103505<div class='textbox'><p class='space-after' id='0EC2CD6E'>Figuur 3: Samenhang van de relevante ethische kaders</p></div>
+-496570103505<div class='textbox'><p class='space-after' id='0EC2CD6E'>Figuur : Samenhang van de relevante ethische kaders</p></div>
 
-<div class='textbox'><p class='space-after' id='0EC2CD6E'>Figuur 3: Samenhang van de relevante ethische kaders</p></div>
+<div class='textbox'><p class='space-after' id='0EC2CD6E'>Figuur : Samenhang van de relevante ethische kaders</p></div>
 
   
 
@@ -252,9 +247,9 @@ Op nationaal geo-specifiek niveau zijn er drie ethische kaders die met name van 
 In de afbeelding zijn principes zichtbaar die gericht zijn op het hergebruiken van data, zoals de FAIR principes. Veel andere ethische kaders benadrukken echter dat het hergebruiken van data ook risico’s met zich meebrengt, bv. voor de privacy en non-discriminatie. Deze kaders stellen dat het hergebruik gerechtvaardigd en geconditioneerd moet worden.   
 Ook valt op dat privacy en veiligheid aan bod komen bij deze kaders, terwijl deze aspecten ook sterk terugkomen bij de wetgevende kaders in <b><a href='#'>Fout! Verwijzingsbron niet gevonden.</a></b>. De wetgeving geeft alleen aan wat moet, ethiek gaat verder dan de wet en gaat ook over wat het juiste is.  
 
-### <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#314568C3}
+### Wereldwijde ethische kaders {#314568C3}
 
-#### <a href='#3376B168'>4.2</a> {#2D059625}
+#### Wereldwijde ethische kaders: AI, data-ethiek en FAIR {#2D059625}
 Op mondiaal niveau zijn er verschillende ethische principes over hoe om te gaan met data en AI. De Organisation for Economic Co-operation and Development (OECD) heeft verschillende kaders opgesteld, waaronder de <b>Good Practice Principles for Data Ethics</b> en de <b>AI Principles</b>. <br/>
 De <a href='https://www.oecd.org/en/publications/oecd-good-practice-principles-for-data-ethics-in-the-public-sector_caa35b76-en.html' target='_blank'><b>Good Practice Principles for Data Ethics</b></a> geven inzicht in de waarde en praktische implicaties van data-ethiek in de publieke sector. Ze helpen ambtenaren bij de toepassing van data-ethiek in digitale overheidsprojecten. De principes gaan onder andere over openheid, vertrouwen, publieke integriteit, mensenrechten, controle van burgers en het nemen van verantwoordelijkheid door de overheid. <br/>
 De <a href='https://www.oecd.org/en/topics/ai-principles.html' target='_blank'><b>OECD AI principles</b></a> bieden uitgangspunten voor de betrouwbare ontwikkeling en toepassing van AI en aanbevelingen voor beleidsmakers. Ze bestaan uit vijf op waarden gebaseerde principes (zoals transparantie en verantwoording) en vijf concrete aanbevelingen voor beleidsmakers (zoals investeren in AI onderzoek en het opleiden van mensen).   
@@ -273,14 +268,14 @@ FAIR staat voor:
 </ul>
 Per onderdeel van FAIR zijn er verschillende richtlijnen geformuleerd die helpen om FAIR te bereiken. Het hergebruiken van data en toepassen van FAIR kan risico’s meebrengen voor andere waarden (zie de andere principes in deze paragraaf) en zal in sommige gevallen geconditioneerd kunnen worden.   
 
-#### <a href='#3376B168'>4.2</a> {#14D527DE}
+#### Wereldwijde ethische kaders: geo-specifieke kaders {#14D527DE}
 Naast de generieke mondiale principes, zijn er ook mondiale ethische kaders specifiek gericht op geo-informatie opgesteld.   
 De <a href='https://ethicalgeo.org/locus-charter/' target='_blank'><b>Locus Charter</b></a> is een internationaal initiatief dat begrip wil bieden over de risico’s en oplossingen met betrekking tot het gebruik van locatiedata. Het ‘Charter’ bestaat uit 10 basisbeginselen, die de basis zouden moeten vormen voor het verantwoord en geïnformeerd gebruik van locatiedata. De principes gaan bijvoorbeeld over het beschermen van individuen, het waarborgen van privacy en het bevorderen van transparantie.   <br/>
 In <a href='https://w3c.github.io/sdw/responsible-use/' target='_blank'><b>The Responsible Use of Spatial Data</b></a><b> </b>van standaardenorganisatie W3C (zie paragraaf <a href='#2D393314'>4.5.1</a>), wordt ook ingegaan op de speciale rol van geo-informatie binnen het ethisch gebruik van data. Er worden principes over het ethisch delen van data gepresenteerd vanuit het perspectief van de ontwikkelaar, de gebruiker en toezichthouder of regelgevers. Onderdelen die bijvoorbeeld naar voren komen zijn de doeltreffendheid van data (het moet waarde opleveren als je data verzamelt) en data verzamelen met behoud van privacy. Het document is geen formele W3C aanbeveling en wordt door W3C zelf als werk in ontwikkeling gepresenteerd.  
 
-### <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#76658B0E}
+### Europese ethische kaders {#76658B0E}
 
-#### <a href='#3376B168'>4.2</a> {#4DA1CBAC}
+#### Europese ethische kaders: algemene uitgangspunten {#4DA1CBAC}
 De uitgangspunten voor de geopolitieke propositie van de EU zijn vastgelegd in het <b>EU Digital Compass</b> en de <b>EU Digital Rights and Principles</b>. Bij de bespreking van de <b>wetgevende kaders</b> (paragraaf <a href='#0BC81A8E'>4.2.1</a>) is toegelicht op welke manier de proposities omgezet zijn naar regelgeving.   
 
 Het <a href='https://futurium.ec.europa.eu/en/digital-compass' target='_blank'><b>EU Digital Compass</b></a> uit 2021 is de visie op digitale transformatie van de EU tot 2030. De visie gaat over hoe de EU de digitale transformatie wil vormgeven en welke aspecten daar belangrijk voor zijn (o.a. digitale soevereiniteit, gelijkheid, respect voor burgerrechten). Het <a href='https://digital-strategy.ec.europa.eu/en/policies/digital-decade-policy-programme' target='_blank'>beleidsprogramma voor het Digitale Decennium 2023</a> dat deze visie uitwerkt bevat vier assen waarvoor doelstellingen per 2030 zijn geformuleerd:  
@@ -303,7 +298,7 @@ Voor publieke organisaties ligt de nadruk onder meer op interoperabiliteit, herg
 
 De <a href='https://digital-strategy.ec.europa.eu/en/policies/digital-principles' target='_blank'><b>EU Digital Rights and Principles</b></a> leggen vast hoe Europese waarden en grondrechten moeten gelden in de digitale wereld. Het is een breed gedragen verklaring binnen de EU, die bedrijven, beleidsmakers en andere actoren als leidraad gebruiken bij het ontwikkelen en toepassen van technologie. De verklaring plaatst de mens centraal in de digitale transformatie, met nadruk op solidariteit, inclusie, privacy, keuzevrijheid, participatie, veiligheid en duurzaamheid. De Europese Commissie volgt de principes in het kader van de monitoring van de Digitale Decade. De principes keren ook terug in het Europese beleid.  
 
-#### <a href='#3376B168'>4.2</a> {#455CDF1E}
+#### Europese ethische kaders: AI {#455CDF1E}
 Naast deze algemene uitgangspunten heeft de EU verschillende ethische kaders ontwikkeld op het gebied van AI. Zo is er de <b>Apply AI strategy</b><b>, </b>die beoogt het gebruik van AI te stimuleren (‘AI first policy’) en de EU soevereiner te maken op het gebied van AI. Onderdeel van deze strategie zijn o.a. de regulatory sandboxes<span class='noot'>[13]<span class='noottekst'> Binnen een regulatory sandbox bieden toezichthouders ondersteuning aan aanbieders van AI-systemen. Aanbieders worden bij de ontwikkeling begeleid en kunnen tijdens de ontwikkeling vragen stellen over hoe zij aan de AI-verordening kunnen voldoen. Zo kunnen zij hun product conform de regels op de markt brengen. <br/>
 </span></span>. De <a href='https://www.rdi.nl/documenten/2025/03/25/vormvoorstel-regulatory-sandbox-ai-verordening' target='_blank'>voorlopige uitgangspunten voor deze sandboxes</a> zijn al geformuleerd. De <b>AI Act</b> (zie<b> </b><a href='#3B6C33C3'>4.2.1.3</a><b>) </b>verplicht iedere lidstaat om ten minste één AI regulatory sandbox vanaf augustus 2027 operationeel te hebben.   
 Om aan de verplichtingen van de <b>AI Act</b> te voldoen, is de <a href='https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai' target='_blank'><b>The General-Purpose AI Code of Practice</b></a> ontwikkeld. Deze code ondersteunt aanbieders van general-purpose AI-modellen bij de naleving van hun verplichtingen uit de <b>AI Act</b>. De code bevat onderdelen over transparantie, auteursrecht en, voor modellen met systeemrisico, veiligheid en beveiliging. Het gebruik van de code is vrijwillig, maar kan aanbieders helpen om aan te tonen hoe zij aan hun wettelijke verplichtingen voldoen.  
@@ -313,15 +308,15 @@ Ook zijn er binnen de EU principes opgesteld waar AI aan moet voldoen, zoals de 
 De principes komen wel terug in regelgeving met juridische verplichtingen, ze komen bijvoorbeeld terug in de eisen voor hoog-risico toepassingen onder de <b>AI Act</b> om te kunnen worden toegelaten op de markt.   
 Het Europese <a href='https://www.project-sherpa.eu/' target='_blank'>SHERPA</a> (Shaping the Ethical Dimensions of Smart Information Systems) -project heeft onderzoek gedaan naar het integreren van ethiek en mensenrechten in de ontwikkeling en het gebruik van slimme informatiesystemen, zoals AI. Het project heeft onder meer casestudies, opleidingen en richtlijnen over <a href='https://project-sherpa.eu/wp-content/uploads/2019/12/development-final.pdf' target='_blank'><b>Ethics by design</b></a> opgeleverd. Ethics by design is een benadering waarbij ethiek vanaf het begin wordt geïntegreerd in de ontwikkeling van AI.   
 
-### <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#1CA01DAC}
+### Nederlandse ethische kaders  {#1CA01DAC}
 Op nationaal niveau is er een onderscheid te maken tussen algemene ethische principes, vaak gericht op data-ethiek aan de ene kant, en hulpmiddelen, protocollen en strategieën die proberen deze waarden te realiseren aan de andere kant. Ook zijn er geo-specifieke ethische kaders op nationaal niveau. De ethische principes komen eerst aan bod.   
 
-#### <a href='#3376B168'>4.2</a> {#40868B6A}
+#### Nederlandse ethische kaders: principes {#40868B6A}
 Het ministerie van BZK werkt samen met andere stakeholders aan de borging van <a href='https://www.digitaleoverheid.nl/publieke-waarden/' target='_blank'><b>Publieke waarden en mensenrechten</b></a> bij de inzet van nieuwe technologieën. Er<b> </b>wordt samengewerkt door het onderzoeken van kansen en risico's van digitalisering en het ontwikkelen van wetgeving en beleid (aanvullend op al bestaand beleid van bijvoorbeeld de <b>AVG, DSA </b>en <b>AI Act</b>). De meeste richtlijnen worden internationaal bepaald. Nederland neemt deel aan commissies van de Raad van Europa op het gebied van mensenrechten en digitalisering en verschillende werkgroepen binnen de Europese Commissie.  
 Op nationaal niveau is er wel aandacht voor ethische principes. Zo heeft de Digital Society, een samenwerkingsprogramma van de Nederlandse universiteiten, een overzicht gemaakt van <a href='https://www.thedigitalsociety.info/nl/over/dataprincipes/' target='_blank'><b>vier belangrijke </b><b>data</b><b>principes</b></a> op het gebied van data-ethiek. De <b>FAIR </b>principes (<a href='#2D059625'>4.3.1.1</a>) zijn bijvoorbeeld in het overzicht opgenomen, maar ook <b>FACT</b> (Fair, Accurate, Confidential en Transparent), <b>SHARED </b>(Sustainable, Harmonious, Affective, Relevant, Empowering en Diverse) en <b>ROBUST</b> (Resilient, Open, Beneficial, User-oriented, Secure en Trustworthy). Deze principes leveren input en inspiratie voor de ontwikkeling van protocollen en werkwijzen. 
 Het Rathenau Instituut heeft in het Rathenau Manifest <a href='https://www.rathenau.nl/nl/digitalisering/rathenau-manifest-stel-nu-10-ontwerpeisen-aan-de-digitale-samenleving-van-morgen' target='_blank'><b>10 ontwerpeisen aan de digitale samenleving van morgen</b></a> geformuleerd. De eisen zijn gericht op het waarborgen van publieke waarden bij voortschrijdende digitalisering. Voorbeelden zijn het recht om online anoniem te kunnen zijn en het behouden van controle over de eigen digitale identiteit.  
 
-#### <a href='#3376B168'>4.2</a> {#49866DFB}
+#### Nederlandse ethische kaders: strategieën en toepassingen {#49866DFB}
 In Nederland zijn er verschillende gedragscodes ontwikkeld, die praktische invulling geven aan hoe de overheid verantwoord digitaliseert. Op nationaal niveau is de <a href='https://www.digitaleoverheid.nl/publieke-waarden/goed-digitaal-openbaar-bestuur/' target='_blank'><b>Code goed digitaal openbaar bestuur</b></a> (CODIO) ontwikkeld. Deze code is gebaseerd op een analyse van 45 belangrijke (internationale) codes voor digitaal bestuur, waaronder bijvoorbeeld <b>de OECD AI principes (</b>paragraaf <a href='#2D059625'>4.3.1.1</a><b>) </b>en de <b>10 ontwerpeisen aan de digitale samenleving van morgen </b>(paragraaf <a href='#40868B6A'>4.3.3.1</a>).<b> </b>De code identificeert waarden die overheidsorganisaties kunnen gebruiken om goed digitaal openbaar bestuur te borgen en biedt handvatten om deze waarden organisatorisch toe te passen. De Code is opgebouwd rond drie fundamenten: democratie, rechtsstaat en bestuurskracht. Deze fundamenten zijn uitgewerkt in 32 waarden, waaronder privacy, non-discriminatie, uitlegbaarheid en inclusie. Er is al een CODIO-instrument ontwikkeld om de code in de praktijk te brengen: <a href='https://www.rijksoverheid.nl/documenten/rapporten/2025/01/31/handleiding-het-codio-instrument' target='_blank'>Het CODIO-instrument</a>.  
 
 Ook op gemeentelijk niveau, <a href='https://vng.nl/sites/default/files/2019-11/09a-bijlage-principes-voor-de-digitale-samenleving.pdf' target='_blank'><b>Principes digitale samenleving van de VNG</b></a>, en provinciaal niveau, <a href='https://www.ipo.nl/wp-content/uploads/sites/5/2025/08/Interprovinciale-gids-ethiek-en-digitale-transformatie.pdf' target='_blank'><b>Interprovinciale Gids Ethiek en Digitale Transformatie van het IPO</b></a><b>, </b>zijn er principes en handvatten voor verantwoord datagebruik ontwikkeld. Dit zijn kaders die helpen met de uitvoering van behoorlijk datagebruik en data-ethiek in concrete projecten.  
@@ -329,7 +324,7 @@ Ook op gemeentelijk niveau, <a href='https://vng.nl/sites/default/files/2019-11/
 Daarnaast zijn er specifieke toepassingen ontwikkeld voor de implementatie van AI. <b>Het Algoritmekader</b> is een handreiking voor overheidsorganisaties die algoritmen ontwikkelen of inzetten, met een overzicht van de relevante vereisten, maatregelen en instrumenten voor verantwoorde inzet van algoritmen. Een onderdeel is bijvoorbeeld een interactieve beslisboom die je helpt vast te stellen of de Europese <b>AI Act</b> (paragraaf <a href='#3B6C33C3'>4.2.1.3</a>) geldt voor jouw AI-toepassing en hoe je daarmee aan de slag kunt. Het beleidskader helpt daardoor met de implementatie van de Europese<b> AI Act </b>en is gerelateerd aan de<b> Ethics guidelines for trustworthy AI</b>. <br/>
 Het <a href='https://www.rijksoverheid.nl/documenten/rapporten/2026/02/16/impact-assessment-mensenrechten-en-algoritmes' target='_blank'><b>Impact Assessment Mensenrechten en Algoritmes</b></a> (IAMA) is een ander belangrijk onderdeel van het algoritmekader. Het IAMA helpt overheidsorganisaties om inzicht te krijgen in de mogelijke impact van algoritmen op mensenrechten en om keuzes te maken bij de ontwikkeling en het gebruik. De IAMA helpt met het uitvoeren van een grondrechteneffectbeoordeling (FRIA) die verplicht is voor bepaalde hoog-risico AI systemen onder de AI Act.    
 
-#### <a href='#3376B168'>4.2</a> {#5C6F8B1E}
+#### Nederlandse ethische kaders: geo-specifieke kaders {#5C6F8B1E}
 Voor Zicht op Nederland spelen drie geo-specifieke ethische kaders een belangrijke rol: de <b>Leidraad Waardengedreven Opdrachtgeven, </b>de<b> Ethische referentie locatiedata </b>en de<b> Leidende Principes Digital Twins Fysieke Leefomgeving. </b>Veel van de in deze paragraaf aan bod gekomen principes komen hierin terug, de focus ligt bij de kaders op het gebruik van locatiedata.  
 
 De <a href='https://www.geonovum.nl/themas/ethiek/ethische-referentie' target='_blank'><b>Ethische referentie locatiedata</b></a> ondersteunt bij het verantwoord organiseren en gebruiken van locatiedata en vormt zo het kader op het gebied van data-ethiek binnen het ruimtelijk domein. De ethische referentie is gebaseerd op dertien bestaande ethische raamwerken en is teruggebracht tot vier kernwaarden die als meest relevant en urgent worden beschouwd. <br/>
@@ -357,7 +352,7 @@ Specifiek op het gebied van digital twins heeft Geonovum de <a href='https://www
 
 Een principe is bijvoorbeeld dat digital twins adaptief moeten zijn en zich continu moeten kunnen aanpassen aan de veranderingen in de fysieke leefomgeving. Bij elk principe is de relevantie van het principe toegelicht, met de implicaties (wat het principe met zich meebrengt). De principes worden betrokken bij de ontwikkeling van de <b>Referentiearchitectuur Digital Twin </b>(paragraaf<b> </b><a href='#6036F5EF'>4.5.4</a><b>).</b>  
 
-## <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#7309C27F}
+## Governance kaders  {#7309C27F}
 <b>Waar gaat deze paragraaf over?</b>  
 In deze paragraaf komen de governance kaders aan bod. Deze kaders omvatten afspraken over hoe de governance ingericht is ten behoeve van een ecosysteem (afspraken binnen dataspaces bv.). Het gaat dan met name om afspraken over rollen en verantwoordelijkheden, bijvoorbeeld over hoe de sturing, besluitvorming, het toezicht, de risicobeheersing en de verantwoording is ingericht. Veel van deze governance is al ingericht en werkend. Daarnaast zijn de kaders over data governance (en hoe de data governance ingericht zou moeten worden) onderdeel van de governance kaders.   
 De kaders uit deze paragraaf zijn niet juridisch van aard, de juridische kaders zijn in paragraaf <a href='#3376B168'>4.2</a> toegelicht. Wel komen vergelijkbare kaders die gebaseerd zijn op juridische wetgeving terug (zoals INSPIRE en HVD). Ook zijn veel governance afspraken gelinkt aan concrete technische architecturen die in paragraaf <a href='#1DF74C07'>4.5</a> aan bod komen.   
@@ -366,7 +361,7 @@ De kaders uit deze paragraaf zijn niet juridisch van aard, de juridische kaders 
 De doelen laten zien wat de governance kaders in het algemeen proberen te bereiken. Het gaat bij de governance kaders om afspraken en regels voor het realiseren en functioneren van ecosystemen voor data-inwinning, datadeling, data-analyse en datavisualisatie. Dit zijn afspraken over rollen en verantwoordelijkheden voor de activiteiten van de data-waardeketen. Bestaande governance kaders en of voorbeeldkaders kunnen mogelijk gebruikt worden bij het inrichten van de governance van nieuwe componenten in de datawaardeketen, zoals de DS FL en NLDT.   
 
 In de onderstaande afbeelding is een overzicht van de samenhang van de relevante governance kaders zichtbaar:  
-<figure id='d6aDeBjBa'><img src='media/image9.png' alt='Picture 9' style='width: 100%;'></img>
+<figure id='d6aDeBjBb'><img src='media/image9.png' alt='Picture 9' style='width: 100%;'></img>
 <figcaption>Samenhang van de relevante governance kaders</figcaption></figure>
 
 
@@ -461,10 +456,10 @@ De organisaties die standaarden maken, komen bij de bespreking van de technische
 </table>
 
 
-### <a href='#3376B168'>4.2</a>    <a href='#3376B168'>4.2</a> {#64EAC998}
+### Mondiale en Europese governance kaders      {#64EAC998}
 Op mondiaal niveau is<b> </b>de <a href='https://dama.org/learning-resources/dama-data-management-body-of-knowledge-dmbok/' target='_blank'><b>DAMA </b><b>Data Management Body of Knowledge</b></a> (<b>DAMA DMBOK)</b> een erkend raamwerk voor datamanagement en data governance. <b>DAMA DMBOK</b> richt zich op organisatie, beleid, governance en de proceskant van data management. Het beschrijft principes, best practices, definities en essentiële functies die nodig zijn voor de inrichting van data management. De DAMA-DMBOK onderscheidt elf kennisgebieden voor datamanagement. Data governance is één van deze kennisgebieden die een centrale en coördinerende positie inneemt:  
-<figure id='d6aDeCbCbB'><img src='media/image10.png' alt='Afbeelding met tekst, elektronica, compactdisk, cirkel' style='width: 43.154727462099295%;'></img>
-<figcaption>Figuur 4: De elf aspecten van data governance volgens DAMA DMBOK</figcaption></figure>
+<figure id='d6aDeCbCbC'><img src='media/image10.png' alt='Afbeelding met tekst, elektronica, compactdisk, cirkel' style='width: 43.154727462099295%;'></img>
+<figcaption>Figuur : De elf aspecten van data governance volgens DAMA DMBOK</figcaption></figure>
 
 Het raamwerk heeft als doel consensus te creëren over het wat, wie en waarom van data management en de verschillende kennisgebieden. Het kan als assessment worden gebruikt om de volwassenheid van organisaties te bepalen en een datastrategie vorm te geven. <br/>
 Het is geen verplichtende standaard, maar een best practice over hoe data management ingericht zou kunnen worden.   
@@ -472,8 +467,8 @@ Het is geen verplichtende standaard, maar een best practice over hoe data manage
 Op Europees niveau zijn er verschillende governance afspraken ten behoeve van dataspaces. Binnen het <b>Europese wetgevende raamwerk voor de dataspaces</b> (zie paragraaf <a href='#7615FD0B'>4.2.1.2</a>) wordt er (onder andere) ondersteuning geboden door het Data Spaces Support Center<b> </b>(DSSC), zie <i><a href='#'>Tabel 1</a></i>.   
 Een voorbeeld van een belangrijk hulpmiddel voor het opzetten van een dataspace van het DSSC, is de <b>Blueprint European Data Spaces</b><b>. </b>Deze blauwdruk is een raamwerk ter ondersteuning van de implementatie en ontwikkeling van dataspaces. De blauwdruk stimuleert interoperabiliteit tussen de verschillende dataspaces door een referentie met dezelfde modellen, termen en werkwijzen toe te passen. In de blauwdruk vind je het conceptuele model van dataspaces, met een uitleg van de onderdelen (concepten) van de dataspace. <br/>
 De dataspace bouwstenen vormen ook een belangrijk onderdeel van de blauwdruk, deze bouwstenen brengen de capaciteiten en mogelijkheden van de dataspace in beeld. De bouwstenen bestaan uit governance bouwblokken en technische bouwblokken (zie paragraaf <a href='#2D393314'>4.5.1</a>). Hieronder een illustratie van de bouwblokken van de <a href='https://dssc.eu/space/BVE2/1071252613/Business+and+Organisational+Building+Blocks' target='_blank'><b>governance </b><b>blueprint</b></a> opgenomen:  
-<figure id='d6aDeCbIbC'><img src='media/image11.png' alt='Afbeelding met tekst, schermopname, Lettertype, nummer' style='width: 77.73584458637498%;'></img>
-<figcaption>Figuur 5: De governance bouwblokken van de Europese dataspace blueprint</figcaption></figure>
+<figure id='d6aDeCbIbB'><img src='media/image11.png' alt='Afbeelding met tekst, schermopname, Lettertype, nummer' style='width: 77.73584458637498%;'></img>
+<figcaption>Figuur : De governance bouwblokken van de Europese dataspace blueprint</figcaption></figure>
 
 Binnen elke bouwsteen zijn de aanbevolen werkwijzen, standaarden, specificaties, hulpmiddelen en referentie-implementaties, beschikbaar. In de <a href='https://docs.geostandaarden.nl/eu/VerkenningDataspaces/' target='_blank'>Verkenning dataspaces</a> worden de bouwblokken ook toegelicht.   
 De blauwdruk is het generieke kader dat wordt toegepast bij de ontwikkeling van dataspaces. Vanuit het perspectief van ZoN zijn twee domeinspecifieke dataspaces in het bijzonder van belang: de <b>Green Deal Dataspace</b> en de <b>DS4SCC Dataspace</b>. Er bestaan echter nog <a href='https://digital-strategy.ec.europa.eu/en/policies/data-spaces' target='_blank'>meer initiatieven en afspraken voor sectorale dataspaces</a>.   
@@ -481,7 +476,7 @@ De <a href='https://www.greendealdata.eu/' target='_blank'><b>Green Deal Dataspa
 De Green Deal Dataspace is met name van belang voor de ontwikkeling van de <b></b><a href='#'>Doelarchitectuur Dataspace Fysieke Leefomgeving (DS DFL)</a><b></b>.<b> </b>De doelen en de verwachte inhoud van de GDDS zullen vermoedelijk namelijk voor een groot deel met die van DSFL overlappen. Data vanuit <b>INSPIRE</b> zullen in ieder geval in de dataspaces terechtkomen.   
 Voor de <a href='https://www.ds4sscc.eu/about/the-project' target='_blank'><b>European Data Space for Sustainable and Smart Cities and Communities </b></a>(<b>DS4SSCC</b>) is een <a href='https://inventory.ds4sscc.eu/' target='_blank'>governance blueprint</a> ontwikkeld. De blueprint is gebaseerd op de generieke EU-variant en biedt hulpmiddelen die nodig zijn om een dataspace te bouwen. In de blueprint zijn onder andere use cases, een referentiearchitectuur en een roadmap voor de implementatie opgenomen. Het project wordt eind 2026 afgerond. De resultaten vormen input voor het bredere Europese ecosysteem, onder andere in de <b>LDT Citiverse</b> <b>EDIC, </b>zie<b> </b><i><a href='#'>Tabel 1</a></i><b></b>. De ontwikkeling van DS4SSCC is gerelateerd aan de ontwikkeling van de <b></b><a href='#'>Referentiearchitectuur Networked Local Digital Twin (NLDT)</a><b></b><u>.</u>   
 
-### <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#3E76586F}
+### Mondiale en Europese geo-specifieke governance kaders  {#3E76586F}
 Op mondiaal niveau neemt de VN een rol in op het gebied van geo-informatie via de <b>UN-GGIM</b>, zie <i><a href='#'>Tabel 1</a></i>. De UN-GGIM is bezig met de ontwikkeling van verschillende programma’s. Voorbeelden van programma’s zijn het <a href='https://ggim.un.org/UN-IGIF/' target='_blank'>United Nations Integrated Geospatial Information Framework</a> en de <a href='https://ggim.un.org/Revised-Standards-Guide/' target='_blank'>UNGGIM Standards Guide</a>. De programma’s, principes en richtlijnen zijn niet verplichtend en niet juridisch bindend. Wel kunnen ze helpen met het ontwikkelen van kaders in Europa en Nederland. Principes zoals interoperabiliteit, datakwaliteit en open standaarden komen ook terug in Europese en nationale regelgeving.   
 
 INSPIRE en HVD zijn al uitvoerig aan bod gekomen bij de bespreking van de juridische kaders (paragraaf <a href='#7615FD0B'>4.2.1.2</a>). De governance afspraken die volgen uit de juridische wetgeving worden hier echter nog kort benoemd. Zo zijn er verschillende <b>afspraken binnen INSPIRE en HVD</b> waar rekening mee gehouden moet worden. <br/>
@@ -491,7 +486,7 @@ Voor de governance afspraken uit de HVD verwijzen we je naar: <a href='https://d
 <br/>
 </span></span>.   
 
-### <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#58ACE19D}
+### Nederlandse governance kaders  {#58ACE19D}
 In Nederland is de strategische koers met betrekking tot digitalisering in <a href='https://www.digitaleoverheid.nl/nederlandse-digitaliseringsstrategie-nds/' target='_blank'><b>De Nederlandse Digitaliseringsstrategie</b></a> (<b>NDS</b>) vastgelegd. NDS bouwt voort op eerder digitaliseringsbeleid, waaronder de <a href='https://www.rijksoverheid.nl/documenten/rapporten/2023/12/22/geactualiseerde-werkagenda-waardengedreven-digitaliseren-2024' target='_blank'>Werkagenda Waardengedreven Digitaliseren</a> (2022-2024), waarin publieke waarden en mensgerichte digitalisering centraal stonden.   
 Het doel van NDS is dat Nederland als 1 overheid samen gaat werken aan zes afgestemde prioriteiten rondom digitalisering. De noodzaak van een gezamenlijke aanpak, standaarden en het wegnemen van juridische knelpunten zijn genoemd als interventies om dit te bereiken. <br/>
 Prioriteiten zijn onder andere, data (<b>IBDS</b> en het <b>Federatief Datastelsel </b>dragen bij aan de uitvoering van deze prioriteit), digitale dienstverlening (<b>MIDO</b> en <b>GDI </b>dragen bij aan de uitvoering van deze prioriteit) en AI. De verschillende strategieën en programma’s die nader in deze paragraaf zijn toegelicht, vallen dan ook onder de strategische doelen van NDS. Een van de strategische doelen die de NDS wil realiseren, is bijvoorbeeld dat de gehele overheid datagedreven werkt via het <b>Federatief Datastelsel.</b>     
@@ -511,7 +506,7 @@ Een andere prioriteit van de <b>Nederlandse Digitaliseringsstrategie</b> is AI. 
 </span></span></u></span></b><b> labs</b> van de Nederlandse AI Coalitie, zie <i><a href='#'>Tabel 1</a></i>,  zijn publiek-private onderzoeks- en innovatieverbanden waarin organisaties samenwerken aan verschillende aspecten rondom AI. In ELSA labs worden, met concrete use-cases en praktijkervaringen,  richtlijnen en kaders voor AI-toepassingen ontwikkeld en getoetst. De resultaten dragen bij aan de ontwikkeling en handhaving van wetgeving en bieden advies aan ontwikkelaars en gebruikers van AI. In 2025 en 2026 zijn nieuwe labs gestart en verschillende richtlijnen zijn dan ook nog in ontwikkeling. <br/>
 De ELSA labs richten zich op verschillende onderwerpen, waaronder ook AI-gedreven digital twins. Ook werkt de AIC4NL, in samenwerking met TNO, aan AI factories. Een AI factory bestaat uit een expertisecentrum en een gespecialiseerde AI-supercomputer en biedt bedrijven, kennisinstellingen en overheden toegang tot expertise en rekenkracht voor het ontwikkelen van betrouwbare AI-toepassingen. Er wordt gewerkt aan een <a href='https://nlaifabriek.nl/' target='_blank'>AI factory in Groningen</a>.  
 
-### <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#7C140EA5}
+### Nederlandse geo-specifieke governance kaders  {#7C140EA5}
 Belangrijk voor het functioneren van een federatief datastelsel zijn de basisregistraties. Vanuit het perspectief van ZoN is deze handreiking gericht op de basisregistraties met een ruimtelijke component. Zes van de tien basisregistraties hebben een geo-component: BAG, BGT, BRK, BRT, BRO en WOZ. Vijf van deze basisregistraties (met uitzondering van de WOZ) zijn in het PDOK beschikbaar.<br/>
 Er zijn verschillende <b>governance afspraken over deze geo-basisregistraties, </b>naast de wetgeving die aan bod is gekomen in paragrafen <a href='#5BBB3A74'>4.2.2.1</a> en <a href='#55AF181D'>4.2.2.3</a> (zoals het aanwijzen van bepaalde taken m.b.t. de basisregistraties uit de <b>Kadasterwet</b>). Er liggen verschillende <a href='https://www.noraonline.nl/wiki/Het_huidige_Stelsel_van_Basisregistraties' target='_blank'>principes</a> aan het stelsel ten grondslag.<br/>
 In tabel 2 hieronder zijn de zes geo-basisregistraties opgenomen. Met informatie over de inhoud van de registratie, de beheerder en de bronhouder. De beheerder is in dit geval verantwoordelijk voor het beheer van de landelijke voorziening of registratie waar de data beschikbaar wordt gesteld. De bronhouder is verantwoordelijk voor de inwinning, bijhouding of aanlevering van de gegevens. Specifieke governance afspraken over op welke manier data aangeleverd moet worden, zijn indien van toepassing te vinden via de links (onder ‘afspraken voor bronhouders’):  
@@ -587,7 +582,7 @@ Voor algemeen geldende afspraken rondom datadelen wordt invulling gegeven aan af
 </table>
 
 
-## <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#1DF74C07}
+## Technische kaders  {#1DF74C07}
 <b>Waar gaat deze paragraaf over?</b>  
 In deze paragraaf lopen we de relevante technische kaders langs. De technische kaders bestaan uit verschillende (technische) standaarden en architecturen.  
 De technische kaders die in deze paragraaf aan bod komen, zijn grofweg in te delen in twee groepen: kaders (standaarden en architecturen) gerelateerd aan dataspaces (paragrafen 3.4.1 en 3.4.2) en kaders gerelateerd aan digital twins (paragrafen 3.4.3 en 3.4.4). De standaarden voor de dataspaces gaan met name over de eerste twee stappen van de datawaardeketen: het inwinnen en delen van data. De digitale twin standaarden gaan vooral over de laatste twee stappen, de analyse en visualisatie. De ontwikkelingen van digitale tweelingen en dataspaces zijn echter wel nauw met elkaar verbonden. Zo zijn digitale tweelingen afnemers van diensten van dataspaces. Hoewel de digitale tweeling ook andere databronnen en functionaliteiten moet kunnen aanspreken.  
@@ -600,9 +595,9 @@ In sommige gevallen is het verplicht een standaard toe te passen (zie <a href='#
 Hieronder is in de afbeelding de samenhang van de technische kaders opgenomen:  
 <img src='media/image12.png' alt='Picture 47' style='width: 100%;'></img>
 
--554711108126<div class='textbox'><p class='space-after' id='3F05CED6'>Figuur 6: Samenhang van de relevante technische kaders</p></div>
+-554711108126<div class='textbox'><p class='space-after' id='3F05CED6'>Figuur : Samenhang van de relevante technische kaders</p></div>
 
-<div class='textbox'><p class='space-after' id='3F05CED6'>Figuur 6: Samenhang van de relevante technische kaders</p></div>
+<div class='textbox'><p class='space-after' id='3F05CED6'>Figuur : Samenhang van de relevante technische kaders</p></div>
 
   
 
@@ -792,7 +787,7 @@ Ook is er voor elke standaard een link opgenomen naar het betreffende document, 
 </table>
 
 
-### <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#2D393314}
+### Mondiale en Europese technische kaders Dataspaces  {#2D393314}
 Internationaal zijn voor Nederland de meeste geo-standaarden afkomstig van de standaardisatieorganisaties <a href='https://www.iso.org/standards.html' target='_blank'><b>International Organization for Standardization</b></a> (<b>ISO</b>) en het <a href='https://www.ogc.org/standards/' target='_blank'><b>Open Geospatial Consortium</b></a> (<b>OGC</b>).   
 Het <b>OGC</b> ontwikkelt standaarden om geo-data, kaarten en geografische software beter uitwisselbaar en interoperabel te maken. De standaarden variëren sterk: er zijn standaarden voor APIs, voor dataopslag, voor het opzoeken en vinden van data, voor datamodellen, en voor visualisatie van data. Een aantal voorbeelden zijn in <i><a href='#'>Tabel 3</a></i> opgenomen.  
 Geonovum is actief lid van het <b>OGC</b> met stemrecht, dit is echter geen formele vertegenwoordiging namens Nederland.  
@@ -812,7 +807,7 @@ Vanuit INSPIRE (zie paragraaf <a href='#7615FD0B'>4.2.1.2</a>) worden ook <a hre
 
 <b>De Europese dataspace</b> blauwdruk bevat ook <b>technische bouwblokken</b>, zie paragraaf <a href='#64EAC998'>4.4.1</a> voor meer informatie over de blauwdruk. De bouwblokken kunnen gebruikt worden voor het technisch inrichten van verschillende onderdelen van een dataspace. De technische bouwblokken zijn onder te verdelen in drie onderdelen: data-interoperabiliteit, datasoevereiniteit en vertrouwen, en datawaardecreatie-enablers. In de afbeelding hieronder zijn de bouwblokken weergegeven:  
 <figure id='d6aDfCbObB'><img src='media/image11.png' alt='Afbeelding met tekst, schermopname, Lettertype, nummer' style='width: 100%;'></img>
-<figcaption>Figuur 7: De technische bouwblokken van de Europese dataspace blueprint</figcaption></figure>
+<figcaption>Figuur : De technische bouwblokken van de Europese dataspace blueprint</figcaption></figure>
 
 
 Binnen elk bouwblok wordt gespecificeerd wat de bouwblokken betekenen, welke capaciteiten eronder vallen (hoe het aan de doelen bijdraagt) en ook welke standaarden en specificaties er gebruikt kunnen worden binnen het bouwblok.  
@@ -835,9 +830,9 @@ Dit laat zien dat er vanuit defensie steeds meer behoefte is om te komen tot sta
 </table>
 
 
-### <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#1C77C093}
+### Nederlandse technische kaders Dataspaces  {#1C77C093}
 
-#### <a href='#3376B168'>4.2</a> {#7B14ACB1}
+#### Nederlandse standaarden {#7B14ACB1}
 Veel standaarden worden op internationaal niveau ontwikkeld, maar in de Nederlandse normalisatieorganisatie (<b>NEN</b>) worden ook afspraken vastgelegd in normen en richtlijnen (zie bijvoorbeeld ook <i><a href='#'>Tabel 3</a></i>). Er is binnen de NEN een <a href='https://www.nen.nl/normcommissie-geo-informatie' target='_blank'>normcommissie voor geo-informatie</a>, Geonovum neemt deel aan deze commissie. Een relevante standaard van NEN is NEN3610, het basismodel voor geo-informatie. Deze standaard sluit aan op het generieke <a href='https://docs.geostandaarden.nl/mim/mim/' target='_blank'><b>Metamodel Informatie Modellering</b></a><b> </b>(MIM). Het MIM is een standaard voor het beschrijven en maken van informatiemodellen. Het MIM is ook voor andere domeinen dan het geo-domein gemaakt en faciliteert hiermee het ontstaan van een overheidsbreed stelsel van vergelijkbare en samenhangende informatiemodellen.  
 
 Veel van de genoemde internationale standaarden (<b>OGC </b>en <b>ISO/TC</b>), maar ook nationale standaarden van de <b>NEN,</b> zijn te vinden in het <a href='https://docs.geostandaarden.nl/rwgs/rw/' target='_blank'><b>Raamwerk </b><b>G</b><b>eo-standaarden</b></a><b> </b>(zie ook<b> </b><i><a href='#'>Tabel 3</a></i><b>). </b>  
@@ -861,7 +856,7 @@ De API strategie draagt bij aan de ontwikkeling van de digitale overheid en stim
 <a href='https://docs.geostandaarden.nl/dcat/dcat-ap-nl30/' target='_blank'><b>DCAT-AP NL</b></a> is het Nederlandse toepassingsprofiel van <b>DCAT-AP </b>(zie paragraaf <a href='#2D393314'>4.5.1</a>), met specifieke afspraken die aansluiten op de Nederlandse situatie. <b>DCAT</b> is gericht op de vindbaarheid over domeinen heen en is op de verschillende domeinen afgestemd. DCAT-AP NL ondersteunt zo de uitwisseling van metadata tussen Nederlandse datacatalogi, maar ook tussen Nederlandse en EU-datacatalogi. Het kan daardoor bijvoorbeeld ondersteunen in hoe het <b>NGR</b> op data.overheid.nl aan kan sluiten. <b>DCAT-AP NL</b> faciliteert ook de verplichtingen vanuit de <b>HVD</b>. <br/>
 DCAT-AP-NL 3.0 wordt per 1 januari 2027 opgenomen op de <b>‘pas toe of leg uit’-lijst</b>.  
 
-#### <a href='#3376B168'>4.2</a> {#4D8D3ADA}
+#### Nederlandse architecturen {#4D8D3ADA}
 Naast deze standaarden, spelen kaders gericht op architectuur een belangrijke rol. Zowel <b>NORA</b> als <b>MIDO/GDI</b> vormen overheidsbrede architectuurkaders en digitale voorzieningen die van belang zijn voor ZoN.   
 
 <a href='https://www.noraonline.nl/wiki/Nederlandse_Overheid_Referentie_Architectuur_(NORA)' target='_blank'><b>NORA</b></a><b>, </b>Nederlandse Overheid Referentie Architectuur, dient als leidraad die alle overheidsorganisaties kunnen gebruiken bij het vormgeven en inrichten van hun digitale dienstverlening.  <br/>
@@ -886,7 +881,7 @@ Bij alle principes is uitgewerkt wat de implicaties zijn, welke functies het raa
 </table>
 
 
-### <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#2E266732}
+### Mondiale en Europese technische kaders Digital twins  {#2E266732}
 Op mondiaal niveau hebben de Open & Agile Smart Cities en Communities, een netwerk van internationale steden dat werkt aan de digitale transformatie, de <a href='https://oascities.org/minimal-interoperability-mechanisms/' target='_blank'><b>Minimale Interoperabiliteitsmechanismen</b></a><b> (</b><a href='https://oascities.org/minimal-interoperability-mechanisms/' target='_blank'><b>MIM's</b><b>)</b></a> opgesteld. De MIM’s zijn ontstaan ​​om een ​​minimaal maar voldoende niveau van interoperabiliteit voor gegevens, systemen en diensten mogelijk te maken in de smart city context. De MIM’s beschrijven hoe systemen data en functionaliteiten moeten uitwisselen en helpen om gegevens te hergebruiken of eenvoudig tussen systemen te laten stromen. <br/>
 Voorbeelden van MIM’s zijn: data ontsluiten via API’s, data aanbieden in een op standaarden gebaseerd formaat en data vindbaar maken met metadata. Er is ook een <a href='https://mims.oascities.org/local-digital-twins/' target='_blank'><b>MIM voor Local Digital Twins</b></a><b> </b>ontwikkeld.   
 <br/>
@@ -908,12 +903,12 @@ Daarnaast zijn er nog <a href='https://www.bimloket.nl/ictstandaarden/' target='
 </table>
 
 
-### <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#6036F5EF}
+### Nederlandse technische kaders Digital twins  {#6036F5EF}
 De Nederlandse standaarden op het gebied van digital twins zijn beperkt. Voor specifieke standaarden op het gebied van DT’s verwijzen we je naar <i><a href='#'>Tabel 3</a></i>. Een Nederlandse <b>BIM-standaard</b>, NEN 2660, is hier bijvoorbeeld in opgenomen.    
 <table id='d6aDfFbD' style='width: 100%;'><colgroup><col id='col1-d6aDfFbD' style='width: 100%;'>
 </colgroup>
-<tbody><tr><td class='left' style='border-top: 0.5pt solid #000000; border-left: 0.5pt solid #000000; border-bottom: 0.5pt solid #000000; border-right: 0.5pt solid #000000;'><p class='space-after' id='304D89A6'><b><i>In ontwikkeling</i></b></p><p class='space-after' id='704C43EF'><b><i>GEO-BIM</i></b></p><p class='space-after' id='70ED13FD'>Er wordt gewerkt aan <a href='https://www.digigo.nu/ilsen-en-richtlijnen/tools-voor-informatiemanagement/3d-geobim/' target='_blank'><b>GEO-BIM standaarden</b></a> die gaan over de integratie van BIM modellen in de geografische context. Dit draagt eraan bij dat de BIM modellen verbonden kunnen worden aan 3D geo-informatie en kunnen worden bekeken in de bredere ruimtelijke context. Hierdoor kunnen ze ook in digital twins opgenomen worden. De aansluiting tussen BIM-modellen, infrastructuurgegevens en geo-informatie is ook een <a href='https://www.digigo.nu/bim-modellen-infrastructuur-en-geo-data-digitaal-op-elkaar-aansluiten/' target='_blank'><b>beleidsmaatregel uit het bestuursakkoord digiGO</b></a>. Binnen deze digiDeal worden op basis van praktijkcases aanvullende afspraken ontwikkeld om de interoperabiliteit tussen geo en BIM te verbeteren.</p><p class='space-after' id='485DBF52'>Een concreet Nederlands initiatief is de Praktijkrichtlijn <a href='https://nl-digigo.github.io/GeoBIM_Georefereren/' target='_blank'><b>Geo</b><b>refere</b><b>re</b><b>n</b><b> GeoBIM</b></a>. Deze beschrijft afspraken en werkwijzen voor het positioneren en combineren van geo- en BIM-modellen, waaronder het gebruik van coördinatenreferentiesystemen, transformaties en referentiedata. </p><p class='space-after' id='61289813'><b><i>Referentiearchitectuur Networked Local Digital Twin (NLDT)</i></b></p><p class='space-after' id='6D604CB1'>ZoN is bezig met het opstellen van een <a href='https://geonovum.github.io/NLDT-Architectuur/' target='_blank'><b>Referentiearchitectuur voor een Networked Local Digital Twin</b></a><b>. </b>Deze referentiearchitectuur bevat afspraken, principes, uitgangspunten en standaarden voor een stelsel van digitale tweelingen voor de fysieke leefomgeving. De architectuur is bedoeld voor iedereen die een rol speelt bij het tot stand brengen van een digitale tweeling voor de fysieke leefomgeving. </p><p id='030C0122'>De architectuur bevat onder andere verschillende architectuurprincipes, waardestromen, capabilities en bouwblokken. In de basis bestaat een digital twin uit de volgende vier bouwblokken: </p><figure id='d6aDfFbDcAoBb'><img src='media/image13.png' alt='Afbeelding met speelgoed' style='width: 83.55369812350098%;'></img>
-<figcaption>Figuur 8: De basis bouwblokken van de NLDT Architectuur</figcaption></figure>
+<tbody><tr><td class='left' style='border-top: 0.5pt solid #000000; border-left: 0.5pt solid #000000; border-bottom: 0.5pt solid #000000; border-right: 0.5pt solid #000000;'><p class='space-after' id='304D89A6'><b><i>In ontwikkeling</i></b></p><p class='space-after' id='704C43EF'><b><i>GEO-BIM</i></b></p><p class='space-after' id='70ED13FD'>Er wordt gewerkt aan <a href='https://www.digigo.nu/ilsen-en-richtlijnen/tools-voor-informatiemanagement/3d-geobim/' target='_blank'><b>GEO-BIM standaarden</b></a> die gaan over de integratie van BIM modellen in de geografische context. Dit draagt eraan bij dat de BIM modellen verbonden kunnen worden aan 3D geo-informatie en kunnen worden bekeken in de bredere ruimtelijke context. Hierdoor kunnen ze ook in digital twins opgenomen worden. De aansluiting tussen BIM-modellen, infrastructuurgegevens en geo-informatie is ook een <a href='https://www.digigo.nu/bim-modellen-infrastructuur-en-geo-data-digitaal-op-elkaar-aansluiten/' target='_blank'><b>beleidsmaatregel uit het </b><b>bestuursakkoord digiGO</b></a>. Binnen deze digiDeal worden op basis van praktijkcases aanvullende afspraken ontwikkeld om de interoperabiliteit tussen geo en BIM te verbeteren.</p><p class='space-after' id='485DBF52'>Een concreet Nederlands initiatief is de Praktijkrichtlijn <a href='https://nl-digigo.github.io/GeoBIM_Georefereren/' target='_blank'><b>Geo</b><b>refere</b><b>re</b><b>n</b><b> GeoBIM</b></a>. Deze beschrijft afspraken en werkwijzen voor het positioneren en combineren van geo- en BIM-modellen, waaronder het gebruik van coördinatenreferentiesystemen, transformaties en referentiedata. </p><p class='space-after' id='61289813'><b><i>Referentiearchitectuur Networked Local Digital Twin (NLDT)</i></b></p><p class='space-after' id='6D604CB1'>ZoN is bezig met het opstellen van een <a href='https://geonovum.github.io/NLDT-Architectuur/' target='_blank'><b>Referentiearchitectuur voor een Networked Local Digital Twin</b></a><b>. </b>Deze referentiearchitectuur bevat afspraken, principes, uitgangspunten en standaarden voor een stelsel van digitale tweelingen voor de fysieke leefomgeving. De architectuur is bedoeld voor iedereen die een rol speelt bij het tot stand brengen van een digitale tweeling voor de fysieke leefomgeving. </p><p id='030C0122'>De architectuur bevat onder andere verschillende architectuurprincipes, waardestromen, capabilities en bouwblokken. In de basis bestaat een digital twin uit de volgende vier bouwblokken: </p><figure id='d6aDfFbDcAoBb'><img src='media/image13.png' alt='Afbeelding met speelgoed' style='width: 83.55369812350098%;'></img>
+<figcaption>Figuur : De basis bouwblokken van de NLDT Architectuur</figcaption></figure>
 
 <p id='67DB7590'>De architectuur sluit aan bij al lopende ontwikkelingen, zoals het <b><a href='#'>Federatief Datastelsel</a></b>. De architectuur is nog in ontwikkeling, maar zal veel van de in deze paragraaf genoemde kaders meenemen. Ook ethische kaders, zoals de<b> Leidende Principes Digital Twins Fysieke Leefomgeving </b>(paragraaf <a href='#5C6F8B1E'>4.3.3.3</a>),<b> </b>liggen aan de architectuur ten grondslag.  </p></td>
 </tr>

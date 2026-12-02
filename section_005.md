@@ -1,5 +1,5 @@
 
-# <u><a href='#3376B168'>4.2</a></u><u><a href='#3376B168'>4.2</a></u><u><a href='#3376B168'>4.2</a></u> {#76B432B7}
+# <u>Bijlage 1: </u><u>Kaders over informatiebeveiliging, privacy en elektronische identificatie</u><u> </u> {#76B432B7}
 <b>Waar gaat deze paragraaf over en waarom zijn kaders die verder van ZoN afstaan relevant?</b>  
 Naast de wetgeving op het gebied van data en digitalisering (paragraaf <a href='#3376B168'>4.2</a>), moet ZoN rekening houden met juridische wetgeving op het gebied van informatiebeveiliging, privacy en elektronische identificatie. Deze wetgeving staat verder van ZoN af, er zijn bijvoorbeeld geen geo-specifieke kaders gerelateerd aan deze onderwerpen opgenomen. Desondanks hebben de kaders een verplichtende werking en kunnen ze mogelijk knellend of juist helpend zijn. 
 Het gaat in deze bijlage dus echt om de juridische wetgeving, in paragraaf <a href='#1C540187'>4.3</a> komen de ethische kaders aan bod. Veel ethische kaders gaan ook over de morele dimensie van privacy en informatiebeveiliging.    
@@ -7,7 +7,7 @@ Het gaat in deze bijlage dus echt om de juridische wetgeving, in paragraaf <a hr
 De doelen in de afbeelding zijn in dit geval opgedeeld in drie onderdelen: informatiebeveiliging, elektronische identificatie en privacy. Het draait hierbij respectievelijk om weerbaarheid tegen dreiging, bescherming van persoonsgegevens en digitale identiteit.   
 
 <figure id='d6aEbFbA'><img src='media/image14.png' alt='Picture 84' style='width: 100%;'></img>
-<figcaption>Figuur 9: Samenhang van de relevante wetgeving voor informatiebeveiliging, privacy en elektronische identificatie</figcaption></figure>
+<figcaption>Figuur : Samenhang van de relevante wetgeving voor informatiebeveiliging, privacy en elektronische identificatie</figcaption></figure>
 
 
 In de afbeelding hieronder zijn verschillende juridische kaders <span style='color: #3C3C3C;'><u>in het kader van informatiebeveiliging, privacy en elektronische identificatie </u></span>weergegeven:  
@@ -24,7 +24,7 @@ center95250<div class='textbox'></div>
 De kaders in de afbeelding staan wat verder af van geo-informatie en ZoN, hierdoor is de invloed die het GI-beraad uit kan oefenen beperkter. Veel van de stukken worden wel door de ministeries via het OBDO vastgesteld, zie <i><a href='#'>Tabel 1</a></i>. Het is wel van belang op de hoogte te blijven van ontwikkelingen.   
 Bij de bespreking van de kaders in onderstaande paragrafen is het Europees en Nederlands niveau samengenomen, omdat er in veel gevallen een sterke relatie aanwezig is. Dit zie je ook in de afbeelding: voor elk Europees kader is er een nationale implementatiewet.   
 
-## <a href='#3376B168'>4.2</a><a href='#3376B168'>4.2</a> {#67AB7FCF}
+## B1.1 Informatiebeveiliging  {#67AB7FCF}
 De <a href='https://eur-lex.europa.eu/EN/legal-content/summary/the-eu-cybersecurity-act.html' target='_blank'><b>Cybersecurity Act</b></a> (CSA) heeft als doel de cyberbeveiliging binnen de EU te versterken en daarmee het vertrouwen in digitale producten, diensten en processen te vergroten. De wet introduceert een Europees certificeringskader waarmee fabrikanten en aanbieders hun digitale producten en diensten op vrijwillige basis kunnen laten certificeren voor cybersecurity. Daarnaast versterkt de wet de rol van de European Union Agency for Cybersecurity (ENISA). ENISA krijgt een permanent mandaat en meer taken: het ondersteunen van lidstaten en EU-instellingen bij het verbeteren van cyberbeveiligingscapaciteiten, het faciliteren van samenwerking, het ontwikkelen van beleidsadviezen en het coördineren van de uitvoering van het certificeringskader.   
 
 De CSA is een verordening en geldt daarmee direct in alle EU-lidstaten. In Nederland is ter uitvoering van de wet de <a href='https://wetten.overheid.nl/BWBR0046349/2022-05-01' target='_blank'><b>Uitvoeringswet cyberbeveiligingsverordening</b></a> vastgesteld. Deze wet voorziet in de nationale taken en bevoegdheden en het toezicht, dat de EU-verordening zelf niet tot in detail voorschrijft. De Rijksinspectie Digitale Infrastructuur (RDI) wordt bijvoorbeeld aangewezen als de toezichthoudende autoriteit voor cybersecurity-certificering in Nederland.  
