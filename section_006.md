@@ -16,4 +16,4 @@ De gebruikte kenmerken: 
 </li>
 </ul>
 
-Deze lijst met kaders is vastgesteld door het GI-beraad. Het werkspoor kaders volgt de ontwikkelingen en stelt bij relevante ontwikkelingen een nieuwe versie van de lijst met kaders vast. Hoe dit proces werkt, lees je in <a href='#3DC0631C'>7</a>.  
+Deze lijst met kaders is vastgesteld door het GI-beraad. Het werkspoor kaders volgt de ontwikkelingen en stelt bij relevante ontwikkelingen een nieuwe versie van de lijst met kaders vast. Hoe dit proces werkt, lees je in <a href='#3DC0631C'>Bijlage 3</a>.  
