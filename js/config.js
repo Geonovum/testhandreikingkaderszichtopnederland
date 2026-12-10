@@ -9,8 +9,9 @@ var respecConfig =
   license: "cc0",
   publishDate: "2026-12-10",
   publishVersion: "1.1.0",
-  github: "https://github.com/geonovum/testhandreikingkaderszichtopnederland/",
-  issueBase: "https://github.com/geonovum/testhandreikingkaderszichtopnederland/issues/",
+  previousPublishDate: "2026-04-02",
+  previousPublishVersion: "1.0.0",
+  previousMaturity: "def",
   edDraftURI: "https://geonovum.github.io/testhandreikingkaderszichtopnederland/",
   canonicalURI: "https://docs.geostandaarden.nl/geen/testhandreikingkaderszichtopnederland/",
   authors: [

@@ -16,6 +16,5 @@ Het document laat relevante kaders zien op het gebied van geo-informatie, data e
 Je hoeft dit document niet van begin tot eind te lezen. Gebruik de leeswijzer in <a href='#052C896F'>Bijlage 5</a> om <b>gericht</b> die onderdelen te raadplegen die passen bij jouw rol of vraagstuk binnen Zicht op Nederland. Het document nodigt uit tot <b>dialoog, gezamenlijke duiding en verdere ontwikkeling van kaders. </b>Het document is een levend document en dient als basis voor gesprek, afstemming en verdere uitwerking binnen het ZoN-ecosysteem.<b> </b>  
 
 <b>Versiebeheer</b>  
-De informatie in dit document is niet gegarandeerd correct of actueel. Dit document is aan verandering onderhevig. In <a href='#561A4494'>Bijlage 4</a>
-  
-<a href='#'>Bijlage 4</a> bij de handreiking vind je het wijzigingsoverzicht, met de wijzigingen die zijn doorgevoerd in deze versie ten opzichte van de voorgaande versie(s).  
+De informatie in dit document is niet gegarandeerd correct of actueel. Dit document is aan verandering onderhevig. In <a href='#561A4494'>Bijlage 4</a> bij de handreiking vind je het wijzigingsoverzicht, met de wijzigingen die zijn doorgevoerd in deze versie ten opzichte van de voorgaande versie(s).  
+Heb je vragen of opmerkingen over iets uit de handreiking. Stuur dan een mail naar: <a href='mailto:WerkgroepKadersZoN@geonovum.nl' target='_blank'>WerkgroepKadersZoN@geonovum.nl</a>.   
