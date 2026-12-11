@@ -12,14 +12,9 @@ var respecConfig =
   previousPublishDate: "2026-04-02",
   previousPublishVersion: "1.0.0",
   previousMaturity: "def",
-  edDraftURI: "https://geonovum.github.io/testhandreikingkaderszichtopnederland/",
+  prevRecURI: "https://github.com/Geonovum/zon-kaderstelling/raw/main/HandreikingZoNEcosysteem-2026.pdf",
   canonicalURI: "https://docs.geostandaarden.nl/geen/testhandreikingkaderszichtopnederland/",
   authors: [
-    {
-      name: "Werkspoor kaders",
-      company: "Geonovum",
-      companyURL: "https://www.geonovum.nl/"
-    },
     {
       name: "Begeleidingsgroep kaders Zicht op Nederland",
       company: "onder leiding van Geonovum",
@@ -27,11 +22,6 @@ var respecConfig =
     }
   ],
   editors: [
-    {
-      name: "Werkspoor kaders",
-      company: "Geonovum",
-      companyURL: "https://www.geonovum.nl/"
-    },
     {
       name: "Begeleidingsgroep kaders Zicht op Nederland",
       company: "onder leiding van Geonovum",
