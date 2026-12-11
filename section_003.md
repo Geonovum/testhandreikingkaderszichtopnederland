@@ -20,7 +20,7 @@ De leden van het GI-beraad zijn afzonderlijk in meer of mindere mate betrokken b
 ## Voortbouwen op bestaande kaders {#7CD6F1E4}
 Kadervorming vindt op veel verschillende plekken plaats. Het is een complex ecosysteem waarvan het van belang is om inzicht in te krijgen, maar ook afspraken te maken over hoe wij omgaan met de governance. Wie bepaalt welke standaarden relevant zijn voor Zicht op Nederland en waar dat dan gebeurt? Onderstaand schema laat een overzicht zien van het algemene uitgangspunt dat we voortbouwen op bestaande kaders, om een stapeling van regels te voorkomen:  
 
-<figure id='d6aCeBcBa'><img src='media/image2.png' alt='De afbeelding laat het principe zien van beinvloeding en gebruiken van kaders. ZoN beinvloedt kaders op de hogere niveaus (nationaal, europees en mondiaal). Maar we gebriken als ZoN ook kaders op mondiaal, Europees en nationaal niveau. ' style='width: 100%;'></img>
+<figure id='d6aCeBcBa'><img src='media/image2.png' alt='De afbeelding laat het principe zien van beinvloeding en gebruiken van kaders. ZoN beinvloedt kaders op de hogere niveaus nationaal, europees en mondiaal. Maar we gebruiken als ZoN ook kaders op mondiaal, Europees en nationaal niveau. ' style='width: 100%;'></img>
 <figcaption>Gebruiken en beïnvloeden van kaders voor verticale en horizontale interoperabiliteit</figcaption></figure>
 
 

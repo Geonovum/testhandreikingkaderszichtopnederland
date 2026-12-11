@@ -49,7 +49,7 @@ Juridische kaders zijn in veel gevallen kaders waar ZoN zich aan moet houden, me
 De doelen die in de afbeelding zichtbaar zijn, laten zien waarvoor de juridische kaders in het leven zijn geroepen. De juridische kaders gaan op hoog niveau over de digitale transformatie, datasoevereiniteit en interoperabiliteit. Concreet wordt dit bereikt door het vervaardigen en beschikbaar stellen van benodigde data. En het mogelijk maken van het hergebruiken van die data door eerlijke en vertrouwde toegang.   
 
 In de afbeelding hieronder staat een overzicht van de samenhang van de relevante (juridische) wetgeving op Europees en Nederlands niveau:  
-<figure id='d6aDcBmBa'><img src='media/image6.png' alt='Dit stroomschema geeft relevante wetgeving en Europese regelgeving weer en laat zien hoe verschillende kaders met elkaar samenhangen. Blauwe vakken zijn via groene stippellijnen verbonden; rechts staat een groene kolom met doelen en onderaan een legenda voor categorieën en statussen. ' style='width: 100%;'></img>
+<figure id='d6aDcBmBa'><img src='media/image6.png' alt='Dit stroomschema geeft relevante wetgeving en Europese regelgeving weer en laat zien hoe verschillende kaders met elkaar samenhangen. Blauwe vakken zijn via groene stippellijnen verbonden rechts staat een groene kolom met doelen en onderaan een legenda voor categorieën en statussen. ' style='width: 100%;'></img>
 <figcaption>Samenhang van de relevante wetgeving</figcaption></figure>
 
 
@@ -240,7 +240,7 @@ De meeste ethische kaders gaan niet specifiek over geografische data. Omdat er s
 
 In de afbeelding hieronder staat een overzicht van de samenhang van de relevante ethische kaders:  
 
-<figure id='d6aDdBmBa'><img src='media/image7.png' alt='Dit schema, getiteld ‘Samenhang ethische kaders’, brengt ethische kaders en hun onderlinge relaties in kaart. Blauwe kaders zijn met pijlen verbonden, groene doelstellingen staan rechts en een legenda onderaan verklaart de kleuren en categorieën. Alle kaders in het figuur en de relaties ertussen worden in de tekst toegelicht. De afbeelding geeft een overzicht van de tekst.' style='width: 100%;'></img>
+<figure id='d6aDdBmBa'><img src='media/image7.png' alt='Dit schema, getiteld Samenhang ethische kaders, brengt ethische kaders en hun onderlinge relaties in kaart. Blauwe kaders zijn met pijlen verbonden, groene doelstellingen staan rechts en een legenda onderaan verklaart de kleuren en categorieën. Alle kaders in het figuur en de relaties ertussen worden in de tekst toegelicht. De afbeelding geeft een overzicht van de tekst.' style='width: 100%;'></img>
 <figcaption>Samenhang van de relevante ethische kaders</figcaption></figure>
 
 
@@ -349,7 +349,7 @@ De <a href='https://www.geonovum.nl/uploads/documents/Protocol%20Waardengedreven
 De leidraad helpt met het op een verantwoorde manier voltooien van een data-gerelateerd opdracht in de praktijk. De waarden uit de <b>Ethische referentie</b> <b>locatiedata</b> komen in de leidraad terug.  
 
 Specifiek op het gebied van digital twins heeft Geonovum de <a href='https://www.geonovum.nl/themas/digital-twins/leidende-principes-digital-twin' target='_blank'><b>Leidende Principes Digital </b><b>Twins</b><b> Fysieke Leefomgeving</b></a> opgesteld, die van toepassing zijn voor het ontwerpen, maken en gebruiken van digital twins. De principes zijn daarbij geen doel op zich, maar helpen bij het maken van fundamentele keuzes ten aanzien van aspecten die van belang zijn bij de ontwikkeling en het gebruik van digital twins. De leidende principes zeggen iets over doel, over vertrouwen, over mensen en over de effectiviteit:  
-<figure id='d6aDdEeBrBa'><img src='media/image8.jpeg' alt='Dit diagram toont de leidende principes voor digital twins voor de fysieke leefomgeving. Het zijn uitgangspunten voor een mensgerichte, betrouwbare en effectieve aanpak, gericht op algemeen welzijn. Vier blauwe rijen bevatten de thema’s doel, vertrouwen, mensen en effectiviteit, met principes zoals transparantie, inclusiviteit, menselijk toezicht, open standaarden en adaptief bestuur.' style='width: 62.60144139776765%;'></img>
+<figure id='d6aDdEeBrBa'><img src='media/image8.jpeg' alt='Dit diagram toont de leidende principes voor digital twins voor de fysieke leefomgeving. Het zijn uitgangspunten voor een mensgerichte, betrouwbare en effectieve aanpak, gericht op algemeen welzijn. Vier blauwe rijen bevatten de themas doel, vertrouwen, mensen en effectiviteit, met principes zoals transparantie, inclusiviteit, menselijk toezicht, open standaarden en adaptief bestuur.' style='width: 62.60144139776765%;'></img>
 <figcaption>Leidende principes Digital Twins Fysieke Leefomgeving</figcaption></figure>
 
 
@@ -364,7 +364,7 @@ De kaders uit deze paragraaf zijn niet juridisch van aard, de juridische kaders 
 De doelen laten zien wat de governance kaders in het algemeen proberen te bereiken. Het gaat bij de governance kaders om afspraken en regels voor het realiseren en functioneren van ecosystemen voor data-inwinning, datadeling, data-analyse en datavisualisatie. Dit zijn afspraken over rollen en verantwoordelijkheden voor de activiteiten van de data-waardeketen. Bestaande governance kaders en of voorbeeldkaders kunnen mogelijk gebruikt worden bij het inrichten van de governance van nieuwe componenten in de datawaardeketen, zoals de DS FL en NLDT.   
 
 In de onderstaande afbeelding is een overzicht van de samenhang van de relevante governance kaders zichtbaar:  
-<figure id='d6aDeBjBa'><img src='media/image9.png' alt='Diagram met titel ‘Samenhang governance kaders’ toont relaties tussen kaders binnen verschillende governance-niveaus. Blauwe en turquoise blokken zijn via gestippelde lijnen verbonden; kleurmarkeringen en legenda onderaan geven categorieën en statussen aan, met doelen apart rechtsboven weergegeven.' style='width: 100%;'></img>
+<figure id='d6aDeBjBa'><img src='media/image9.png' alt='Diagram met titel Samenhang governance kaders toont relaties tussen kaders binnen verschillende governance niveaus. Blauwe en turquoise blokken zijn via gestippelde lijnen verbonden; kleurmarkeringen en legenda onderaan geven categorieën en statussen aan, met doelen apart rechtsboven weergegeven.' style='width: 100%;'></img>
 <figcaption>Samenhang van de relevante governance kaders</figcaption></figure>
 
 
@@ -605,7 +605,7 @@ Naast technische kaders, zullen ook de andere kaders meegenomen worden bij de on
 In sommige gevallen is het verplicht een standaard toe te passen (zie <a href='#1C77C093'>4.5.2</a>).  
 
 Hieronder is in de afbeelding de samenhang van de technische kaders opgenomen:  
-<figure id='d6aDfBlBa'><img src='media/image12.png' alt='Dit diagram, getiteld ‘Samenhang technische kaders’, toont hoe kaders rond dataspaces en digital twins bijdragen aan doelen. Blauwe kaders zijn met blauwe en oranje pijlen verbonden; een groene kolom rechts bevat doelen en een legenda onderaan verklaart de kleurcodes. Alle kaders in het figuur en de relaties ertussen worden in de tekst toegelicht. De afbeelding geeft een overzicht van de tekst.' style='width: 100%;'></img>
+<figure id='d6aDfBlBa'><img src='media/image12.png' alt='Dit diagram, getiteld Samenhang technische kaders, toont hoe kaders rond dataspaces en digital twins bijdragen aan doelen. Blauwe kaders zijn met blauwe en oranje pijlen verbonden; een groene kolom rechts bevat doelen en een legenda onderaan verklaart de kleurcodes. Alle kaders in het figuur en de relaties ertussen worden in de tekst toegelicht. De afbeelding geeft een overzicht van de tekst.' style='width: 100%;'></img>
 <figcaption>Samenhang van de relevante technische kaders</figcaption></figure>
 
 
@@ -816,7 +816,7 @@ Vanuit INSPIRE (zie paragraaf <a href='#7615FD0B'>4.2.1.2</a>) worden ook <a hre
 
 <b>De Europese </b><b>dataspace</b> blauwdruk bevat ook <b>technische bouwblokken</b>, zie paragraaf <a href='#64EAC998'>4.4.1</a> voor meer informatie over de blauwdruk. De bouwblokken kunnen gebruikt worden voor het technisch inrichten van verschillende onderdelen van een dataspace. De technische bouwblokken zijn onder te verdelen in drie onderdelen: data-interoperabiliteit, datasoevereiniteit en vertrouwen, en datawaardecreatie-enablers. In de afbeelding hieronder zijn de bouwblokken weergegeven:  
 
-<figure id='d6aDfCbRbB'><img src='media/image13.png' alt='Het diagram geeft de technische bouwblokken voor een dataspace weer. In drie kolommen: data-interoperabiliteit, datasoevereiniteit en vertrouwen, en aanjagers van waardecreatie. De kolommen bevatten respectievelijk datamodellen, data-uitwisseling en herkomst; identiteitsbeheer, vertrouwenskaders en toegangsbeleid; en datadiensten, publicatie en waardediensten.' style='width: 100%;'></img>
+<figure id='d6aDfCbRbB'><img src='media/image13.png' alt='Het diagram geeft de technische bouwblokken voor een dataspace weer. In drie kolommen data-interoperabiliteit, datasoevereiniteit en vertrouwen, en aanjagers van waardecreatie. De kolommen bevatten respectievelijk datamodellen, data-uitwisseling en herkomst; identiteitsbeheer, vertrouwenskaders en toegangsbeleid; en datadiensten, publicatie en waardediensten.' style='width: 100%;'></img>
 <figcaption>De technische bouwblokken van de Europese dataspace blueprint</figcaption></figure>
 
 
