@@ -20,7 +20,7 @@ De leden van het GI-beraad zijn afzonderlijk in meer of mindere mate betrokken b
 ## Voortbouwen op bestaande kaders {#7CD6F1E4}
 Kadervorming vindt op veel verschillende plekken plaats. Het is een complex ecosysteem waarvan het van belang is om inzicht in te krijgen, maar ook afspraken te maken over hoe wij omgaan met de governance. Wie bepaalt welke standaarden relevant zijn voor Zicht op Nederland en waar dat dan gebeurt? Onderstaand schema laat een overzicht zien van het algemene uitgangspunt dat we voortbouwen op bestaande kaders, om een stapeling van regels te voorkomen:  
 
-<figure id='d6aCeBcBa'><img src='media/image2.png' alt='Picture 1' style='width: 100%;'></img>
+<figure id='d6aCeBcBa'><img src='media/image2.png' alt='De afbeelding laat het principe zien van beinvloeding en gebruiken van kaders. ZoN beinvloedt kaders op de hogere niveaus (nationaal, europees en mondiaal). Maar we gebriken als ZoN ook kaders op mondiaal, Europees en nationaal niveau. ' style='width: 100%;'></img>
 <figcaption>Gebruiken en beïnvloeden van kaders voor verticale en horizontale interoperabiliteit</figcaption></figure>
 
 
@@ -30,7 +30,7 @@ De afbeelding laat externe kaders zien, dit zijn kaders die niet specifiek door 
 Deze handreiking schetst een beeld van de kaders op meerdere niveaus. Zeker niet alle kaders hebben een even groot effect op de doelen van ZoN. In veel gevallen zijn de nationale kaders het relevantst. Zo zijn de ‘pas toe en leg uit’-lijst van het Forum Standaardisatie (paragraaf <a href='#1C77C093'>4.5.2</a>) en het Federatief Datastelsel (paragraaf <a href='#58ACE19D'>4.4.3</a>) bijvoorbeeld erg belangrijk. De nationale kaders zijn vaak wel gebaseerd op de kaders op de ‘hogere’ niveaus. Er staan op de ‘pas toe en leg uit’-lijst verschillende Europese standaarden. Het Federatief Datastelsel heeft ook een relatie met Europese ontwikkelingen.     
 Onderstaande figuur geeft een samenhangend beeld van de belangrijkste Europese en nationale ontwikkelingen die de basis vormen voor de kaders in deze handreiking. Het geeft aan wat de plek is van het ZoN-ecosysteem en welke ontwikkelingen en kaders beïnvloed en gebruikt kunnen worden.  
 
-<figure id='d6aCeBnBb'><img src='media/image3.png' alt='Picture 26' style='width: 100%;'></img>
+<figure id='d6aCeBnBb'><img src='media/image3.png' alt='Stroomschema met als titel ‘Globale samenhang zicht op Nederland en Europa’, dat relaties tussen geografische gegevens en toepassingen op nationaal en Europees niveau toont. Het geeft een aantal kaders weer uit de handreiking en laat zien da alles met elkaar verbonden is. ' style='width: 100%;'></img>
 <figcaption>Globale samenhang Zicht op Nederland en Europa</figcaption></figure>
 
 

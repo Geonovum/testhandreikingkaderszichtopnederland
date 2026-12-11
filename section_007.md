@@ -3,7 +3,7 @@
 De informatie in deze bijlage is gericht op het Actualisatieproces rondom kaders. Als je geïnteresseerd bent in de inhoudelijke beschrijving van de kaders, is dit proces minder van belang.   
 
 De kaders voor Zicht op Nederland worden bijgehouden door Geonovum in opdracht van het GI-beraad. Daarvoor is het van belang om als ecosysteem actief te monitoren op de actuele lijst met kaders (<a href='#2A81DFAC'>Bijlage 2</a>) en daarbij tegelijkertijd melding te maken van knelpunten in deze kaders of kaders die ontbreken. Hiervoor is het volgende proces ingericht:  
-<figure id='d6aGbDaA'><img src='media/image16.png' alt='Picture 12' style='width: 100%;'></img>
+<figure id='d6aGbDaA'><img src='media/image16.png' alt='Stroomdiagram van het actualisatieproces van kaders voor Zicht op Nederland, met alle stappen voor het aanpassen van de handreiking en kaders. ' style='width: 100%;'></img>
 <figcaption>Actualisatieproces kaders voor Zicht op Nederland</figcaption></figure>
 
 

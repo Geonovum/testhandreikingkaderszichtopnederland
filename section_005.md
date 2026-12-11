@@ -6,7 +6,7 @@ Het gaat in deze bijlage dus echt om de juridische wetgeving, in paragraaf <a hr
 
 De doelen in de afbeelding zijn in dit geval opgedeeld in drie onderdelen: informatiebeveiliging, elektronische identificatie en privacy. Het draait hierbij respectievelijk om weerbaarheid tegen dreiging, bescherming van persoonsgegevens en digitale identiteit.   
 
-<figure id='d6aEbFbA'><img src='media/image15.png' alt='Picture 84' style='width: 100%;'></img>
+<figure id='d6aEbFbA'><img src='media/image15.png' alt='Dit schema brengt informatiebeveiliging, elektronische identificatie en privacy samen en toont hoe maatregelen en wetgeving op elkaar aansluiten. Blauwe vakken staan in lagen en zijn met groene of gestippelde pijlen verbonden; rechts staat een groen doelenpaneel en onderaan een legenda met categorieën en statussen.Alle kaders in het figuur en de relaties ertussen worden in de tekst toegelicht. De afbeelding geeft een overzicht van de tekst.' style='width: 100%;'></img>
 <figcaption>Samenhang van de relevante wetgeving voor informatiebeveiliging, privacy en elektronische identificatie</figcaption></figure>
 
 

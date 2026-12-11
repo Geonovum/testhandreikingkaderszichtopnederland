@@ -65,7 +65,7 @@ Paragraaf <span style='color: #0085C6;'><u><a href='#1DF74C07'>4.5</a></u></span
 </ul>
 <b>Bijlage 1 </b><b>– Kaders over informatiebeveiliging, privacy en elektronische identificatie</b>  
 
-<a href='#76B432B7'><span style='color: #0085C6;'><u>Bijlage 1</u></span></a><span style='color: #0085C6;'><u> </u></span>bevat informatie over de Europese en Nederlandse wetgeving rond informatiebeveiliging, privacy en elektronische identificatie.<br/>
+<a href='#76B432B7'>Bijlage 1</a> bevat informatie over de Europese en Nederlandse wetgeving rond informatiebeveiliging, privacy en elektronische identificatie.<br/>
   
 <b>Waarom lezen?:<br/>
 </b>  
@@ -74,7 +74,7 @@ Paragraaf <span style='color: #0085C6;'><u><a href='#1DF74C07'>4.5</a></u></span
 
 <b>Bijlage 2 – Lijst met relevante kaders</b>  
 
-<a href='#2A81DFAC'><span style='color: #0085C6;'><u>Bijlage 2</u></span></a> bestaat uit de lijst met relevante kaders voor ZoN en een toelichting op de classificaties van deze lijst.   
+<a href='#2A81DFAC'>Bijlage 2</a> bestaat uit de lijst met relevante kaders voor ZoN en een toelichting op de classificaties van deze lijst.   
 
 <b>Waarom lezen?:</b>  
 <ul><li>De kaders in deze handreiking zijn op deze lijst met kaders gebaseerd.</li>

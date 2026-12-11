@@ -18,7 +18,7 @@ In de onderstaande afbeelding zie je hoe de programma’s van ZoN zich tot elkaa
 Alle onderdelen van de data-waardeketen<span class='noot'>[3]<span class='noottekst'> De data-waardeketen beschrijft de vier stappen die aan bod komen bij het gebruik van data: data inwinnen, data delen, data analyse en data visualisatie.<br/>
 </span></span> zie je in de afbeelding terugkomen en vallen binnen de scope van de visie ZoN. Kaders voor de verschillende onderdelen van deze waardeketen komen terug in deze handreiking.   
 
-<figure id='d6aBcBmBb'><img src='media/image1.png' alt='Afbeelding met tekst, schermopname, diagram, Plan' style='width: 100%;'></img>
+<figure id='d6aBcBmBb'><img src='media/image1.png' alt='De afbeelding geeft een overzicht van de ZoN programma's. Je ziet dat Data inwinnen, Data delen, en Data analyseren en visualiseren een relatie met elkaar hebben. De verschillende progamma's dragen aan alle onderdelen bij en staan in relatie met elkaar. ' style='width: 100%;'></img>
 <figcaption>Totaalopzet Zicht op Nederland </figcaption></figure>
 
 
