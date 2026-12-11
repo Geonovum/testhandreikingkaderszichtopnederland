@@ -1,7 +1,7 @@
 
 # Bijlage 4: Wijzigingsoverzicht {#561A4494}
 In de onderstaande tabel vind je het wijzigingsoverzicht van de handreiking kaders. Op dit moment zijn alleen de wijzigingen van versie 1.1 zichtbaar. Bij volgende wijzigingen worden die aan de tabel toegevoegd.   
-<table id='d6aHbC' style='width: 100%;'><caption>Wijzigingsoverzicht</caption>
+<table id='d6aHbC' style='width: 100%;'><caption>Tabel 4: Wijzigingsoverzicht</caption>
 <colgroup><col id='col1-d6aHbC' style='width: 19.0020634027387%;'>
 <col id='col2-d6aHbC' style='width: 23.550928531232415%;'>
 <col id='col3-d6aHbC' style='width: 57.44700806602889%;'>
@@ -17,7 +17,7 @@ Dit kader is opgenomen in de handreiking, afbeelding en lijst met kaders. </p><
 </tr>
 <tr><td class='left' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='3B37BE92'>SensorThings-standaarden </p><p class='space-after' id='6496B8C9'>(<b><u></u></b><b><u></u></b><a href='#1DF74C07'>4.5</a><b><u></u></b>)</p></td>
 <td class='left' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='350FF219'>API Standaarden en specificaties voor het opvragen (downloaden) van sensordata. <br/>
-Deze standaard is onderdeel geworden van <a href='#d6aDfBx'>Tabel 5</a>. <i> </i></p></td>
+Deze standaard is onderdeel geworden van <a href='#d6aDfBx'>Tabel 3</a>. <i> </i></p></td>
 </tr>
 <tr><td class='left' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='615B8768'>The Cloud and AI Development Act (CADA)   </p><p id='0F669D8A'> (<b><u></u></b><b><u></u></b><a href='#3B6C33C3'>4.2.1.3</a><b><u></u></b>)</p></td>
 <td class='left' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='6EB67B2A'>De EU heeft een voorstel gedaan voor een Cloud and AI Development Act (CADA). Het gaat momenteel om een voorstel voor een verordening dat nog het Europese wetgevingsproces moet doorlopen. <br/>
@@ -56,7 +56,7 @@ De eerste standaard (<a href='https://digital-strategy.ec.europa.eu/en/library/f
 <td class='left' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='4366F197'>De werkagenda is verouderd en was geldig van 2022-2024, de agenda is vervangen door NDS. </p></td>
 </tr>
 <tr><td class='left' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='64F8562D'>Technische afspraken en standaarden Federatief datastelsel</p><p id='260EEBC5'>(<b><u></u></b><b><u></u></b><a href='#7B14ACB1'>4.5.2.1</a><b><u></u></b>)</p></td>
-<td class='left' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='25779BDE'>De tekst is geactualiseerd met de afspraken en standaarden die in 2026 vanuit FDS zijn vastgesteld. De volgende standaarden zijn toegevoegd aan <a href='#d6aDfBx'>Tabel 5</a>: </p><ul><li>Logboek dataverwerkingen</li>
+<td class='left' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='25779BDE'>De tekst is geactualiseerd met de afspraken en standaarden die in 2026 vanuit FDS zijn vastgesteld. De volgende standaarden zijn toegevoegd aan <a href='#d6aDfBx'>Tabel 3</a>: </p><ul><li>Logboek dataverwerkingen</li>
 <li>Federatieve toegangsverlening</li>
 <li>Federatieve Service Connectiviteit</li>
 </ul>

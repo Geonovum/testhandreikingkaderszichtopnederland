@@ -19,12 +19,22 @@ var respecConfig =
       name: "Werkspoor kaders",
       company: "Geonovum",
       companyURL: "https://www.geonovum.nl/"
+    },
+    {
+      name: "Begeleidingsgroep kaders Zicht op Nederland",
+      company: "onder leiding van Geonovum",
+      companyURL: "https://www.geonovum.nl/"
     }
   ],
   editors: [
     {
       name: "Werkspoor kaders",
       company: "Geonovum",
+      companyURL: "https://www.geonovum.nl/"
+    },
+    {
+      name: "Begeleidingsgroep kaders Zicht op Nederland",
+      company: "onder leiding van Geonovum",
       companyURL: "https://www.geonovum.nl/"
     }
   ]

@@ -40,6 +40,7 @@ Paragraaf <span style='color: #0085C6;'><u></u></span><span style='color: #0085C
 Juridische kaders zijn belangrijk, omdat ze de scope weergeven van wat er juridisch mag en moet. Het is daarom belangrijk voor beleidsafstemming, de verplichtingen rondom compliance en de risico's van het niet voldoen aan de wettelijke kaders.   
 
 <b>Paragraaf 4.3 – Ethische kaders</b>  
+
 Paragraaf <span style='color: #0085C6;'><u><a href='#1C540187'>4.3</a></u></span> gaat over ethische kaders (principes, maar soms ook strategieën), dit zijn kaders over wat moreel het juiste is. Ze zijn vaak gericht op het waarborgen van publieke waarden en mensenrechten.  
 
 <b>Waarom lezen?:</b>  
@@ -87,6 +88,7 @@ Paragraaf <span style='color: #0085C6;'><u><a href='#1DF74C07'>4.5</a></u></span
 </ul>
 
 <b>Bijlage 4 </b><b>–</b><b><span style='color: #3C3C3C;'> Wijzigingsoverzicht</span></b>  
+
 <a href='#561A4494'>Bijlage 4</a> bevat het wijzigingsoverzicht.   
 
 <b>Waarom lezen</b><b>?:</b>  
