@@ -3,7 +3,7 @@ var respecConfig =
 {
   title: "Handreiking kaders Zicht op Nederland",
   shortName: "testhandreikingkaderszichtopnederland",
-  pubDomain: "Nederlandse Geo-informatie Infrastructuur",
+  pubDomain: "ngii",
   specStatus: "ld",
   specType: "hr",
   license: "cc-by",
@@ -13,7 +13,7 @@ var respecConfig =
   previousPublishVersion: "1.0.0",
   previousMaturity: "def",
   edDraftURI: "https://geonovum.github.io/testhandreikingkaderszichtopnederland/",
-  canonicalURI: "https://docs.geostandaarden.nl/geen/testhandreikingkaderszichtopnederland/",
+  canonicalURI: "https://docs.geostandaarden.nl/ngii/testhandreikingkaderszichtopnederland/",
   authors: [
     {
       name: "Begeleidingsgroep kaders Zicht op Nederland",
