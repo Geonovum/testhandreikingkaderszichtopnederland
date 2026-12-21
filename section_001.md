@@ -2,7 +2,7 @@
 # Inleiding {#2B20C45A}
 
 ## Doel van dit document {#41A8277D}
-Dit document biedt inzicht in de kaders die van belang zijn voor de realisatie van de visie <b>Zicht op Nederland (</b><b>ZoN</b><b>)</b>. Wat ZoN precies is, lees je in Hoofdstuk <a href='#5EC0EE93'>2</a>. In het kort is het een visie die richting geeft aan de ambitie van de overheid om tot een samenhangend beeld van onze leefomgeving te komen met behulp van betrouwbare en beschikbare informatie. Dit document beschrijft welke <b>juridische, ethische, </b><b>governance</b><b> en technische kaders</b> relevant zijn voor Zicht op Nederland en hoe deze kaders zich tot elkaar verhouden. Dit helpt met het beoordelen welke kaders relevant en welke je moet gebruiken in specifieke situaties.  
+Dit document biedt inzicht in de kaders die van belang zijn voor de realisatie van de visie <b>Zicht op Nederland (ZoN)</b>. Wat ZoN precies is, lees je in Hoofdstuk <a href='#5EC0EE93'>2</a>. In het kort is het een visie die richting geeft aan de ambitie van de overheid om tot een samenhangend beeld van onze leefomgeving te komen met behulp van betrouwbare en beschikbare informatie. Dit document beschrijft welke <b>juridische, ethische, governance en technische kaders</b> relevant zijn voor Zicht op Nederland en hoe deze kaders zich tot elkaar verhouden. Dit helpt met het beoordelen welke kaders relevant en welke je moet gebruiken in specifieke situaties.  
 
 ## Voor wie is dit document bedoeld? {#423F5611}
 Dit document is relevant voor:  
@@ -16,5 +16,5 @@ Het document laat relevante kaders zien op het gebied van geo-informatie, data e
 Je hoeft dit document niet van begin tot eind te lezen. Gebruik de leeswijzer in <a href='#052C896F'>Bijlage 5</a> om <b>gericht</b> die onderdelen te raadplegen die passen bij jouw rol of vraagstuk binnen Zicht op Nederland. Het document nodigt uit tot <b>dialoog, gezamenlijke duiding en verdere ontwikkeling van kaders. </b>Het document is een levend document en dient als basis voor gesprek, afstemming en verdere uitwerking binnen het ZoN-ecosysteem.<b> </b>  
 
 <b>Versiebeheer</b>  
-De informatie in dit document is niet gegarandeerd correct of actueel. Dit document is aan verandering onderhevig. In <a href='#561A4494'>Bijlage 4</a> bij de handreiking vind je het wijzigingsoverzicht, met de wijzigingen die zijn doorgevoerd in deze versie ten opzichte van de voorgaande versie(s).  
-Heb je vragen of opmerkingen over iets uit de handreiking. Stuur dan een mail naar: <a href='mailto:WerkgroepKadersZoN@geonovum.nl' target='_blank'>WerkgroepKadersZoN@geonovum.nl</a>.   
+Versie 1.0 van de handreiking is in april 2026 door het GI-beraad vastgesteld. De begeleidingsgroep kaders houdt het document actueel op basis van de ontwikkelingen in kaders. In <a href='#561A4494'>Bijlage 4</a> bij de handreiking vind je het wijzigingsoverzicht, met de wijzigingen die zijn doorgevoerd in deze versie ten opzichte van de voorgaande versie(s).  
+De informatie in dit document is niet gegarandeerd correct of actueel. Heb je vragen of opmerkingen over iets uit de handreiking. Stuur dan een mail naar: <a href='mailto:WerkgroepKadersZoN@geonovum.nl' target='_blank'>WerkgroepKadersZoN@geonovum.nl</a>.   

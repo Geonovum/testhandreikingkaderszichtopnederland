@@ -17,7 +17,7 @@ Dit kader is opgenomen in de handreiking, afbeelding en lijst met kaders. </p><
 </tr>
 <tr><td class='left' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='3B37BE92'>SensorThings-standaarden </p><p class='space-after' id='6496B8C9'>(<b><u></u></b><b><u></u></b><a href='#1DF74C07'>4.5</a><b><u></u></b>)</p></td>
 <td class='left' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='350FF219'>API Standaarden en specificaties voor het opvragen (downloaden) van sensordata. <br/>
-Deze standaard is onderdeel geworden van <a href='#d6aDfBx'>Tabel 3</a>. <i> </i></p></td>
+Deze standaard is onderdeel geworden van <a href='#d6aDfBz'>Tabel 3</a>. <i> </i></p></td>
 </tr>
 <tr><td class='left' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='615B8768'>The Cloud and AI Development Act (CADA)   </p><p id='0F669D8A'> (<b><u></u></b><b><u></u></b><a href='#3B6C33C3'>4.2.1.3</a><b><u></u></b>)</p></td>
 <td class='left' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='6EB67B2A'>De EU heeft een voorstel gedaan voor een Cloud and AI Development Act (CADA). Het gaat momenteel om een voorstel voor een verordening dat nog het Europese wetgevingsproces moet doorlopen. <br/>
@@ -31,7 +31,7 @@ Een belangrijk onderdeel is een raamwerk voor cloud- en AI-soevereiniteit, waarm
 Dit kader is opgenomen in de handreiking, afbeelding en lijst met kaders. </p></td>
 </tr>
 <tr><td class='center' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0pt none #000000; border-right: 0.75pt solid #000000;' rowspan='12'><p id='0450BEA1'>1.1 </p><p id='1706F542'>(19-11-2026)</p></td>
-<td class='center' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='1D864CEA'><b>Ontwikkelingen</b><b> in </b><b>kaders</b></p></td>
+<td class='center' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='1D864CEA'><b>Ontwikkelingen in kaders</b></p></td>
 <td class='center' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='44415F36'><b>Toelichting</b></p></td>
 </tr>
 <tr><td class='left' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='473BD218'>Digital twin standaarden in ontwikkeling</p><p id='5CF7AA93'>(<b><u></u></b><b><u></u></b><a href='#2E266732'>4.5.3</a><b><u></u></b>)</p><p id='2457AAA9'> </p></td>
@@ -39,7 +39,7 @@ Dit kader is opgenomen in de handreiking, afbeelding en lijst met kaders. </p><
 De voorlopige status is toegevoegd aan de handreiking als <i>in ontwikkeling</i>, bij de EU Citiverse standaarden. </p></td>
 </tr>
 <tr><td class='left' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='3E08DFE3'>AI Act</p><p id='7581CFD8'> (<b><u></u></b><b><u></u></b><a href='#3B6C33C3'>4.2.1.3</a><b><u></u></b>)</p><p id='100F7D25'> </p></td>
-<td class='left' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='3D40A8AB'>De transparantie-eisen uit de AI Act hebben we meer benadrukt. Ook met het oog dat <i>The AI </i><i>Liability</i><i> & </i><i>Transparency</i><i> Directive </i>is vervallen. De transparantie eisen zijn daarom via de AI Act geregeld. <i> </i></p></td>
+<td class='left' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='3D40A8AB'>De transparantie-eisen uit de AI Act hebben we meer benadrukt. Ook met het oog dat <i>The AI Liability & Transparency Directive </i>is vervallen. De transparantie eisen zijn daarom via de AI Act geregeld. <i> </i></p></td>
 </tr>
 <tr><td class='left' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='57A6064B'>Omnibus wetgeving</p><p id='174C3D4C'> (<b><u></u></b><b><u></u></b><a href='#3B6C33C3'>4.2.1.3</a><b><u></u></b>)</p><p id='62D83C1D'> </p></td>
 <td class='left' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='02C52FF2'>De ontwikkelingen in de Omnibus wetgeving uit 2026 zijn aan de handreiking toegevoegd. Alleen de AI Omnibus is vastgesteld en in werking getreden. De Digitale en Milieu Omnibus treden later in werking. De toekomstige ontwikkelingen zullen t.z.t. worden opgenomen.</p></td>
@@ -56,7 +56,7 @@ De eerste standaard (<a href='https://digital-strategy.ec.europa.eu/en/library/f
 <td class='left' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='4366F197'>De werkagenda is verouderd en was geldig van 2022-2024, de agenda is vervangen door NDS. </p></td>
 </tr>
 <tr><td class='left' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='64F8562D'>Technische afspraken en standaarden Federatief datastelsel</p><p id='260EEBC5'>(<b><u></u></b><b><u></u></b><a href='#7B14ACB1'>4.5.2.1</a><b><u></u></b>)</p></td>
-<td class='left' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='25779BDE'>De tekst is geactualiseerd met de afspraken en standaarden die in 2026 vanuit FDS zijn vastgesteld. De volgende standaarden zijn toegevoegd aan <a href='#d6aDfBx'>Tabel 3</a>: </p><ul><li>Logboek dataverwerkingen</li>
+<td class='left' style='border-top: 0.75pt solid #000000; border-left: 0.75pt solid #000000; border-bottom: 0.75pt solid #000000; border-right: 0.75pt solid #000000;'><p id='25779BDE'>De tekst is geactualiseerd met de afspraken en standaarden die in 2026 vanuit FDS zijn vastgesteld. De volgende standaarden zijn toegevoegd aan <a href='#d6aDfBz'>Tabel 3</a>: </p><ul><li>Logboek dataverwerkingen</li>
 <li>Federatieve toegangsverlening</li>
 <li>Federatieve Service Connectiviteit</li>
 </ul>

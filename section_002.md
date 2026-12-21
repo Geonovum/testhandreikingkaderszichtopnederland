@@ -23,7 +23,8 @@ Alle onderdelen van de data-waardeketen<span class='noot'>[3]<span class='nootte
 
 
 ## Waarom dit document? {#093AACDB}
-Een essentieel onderdeel van het realiseren van de visie is het werken op basis van kaders (zie Hoofdstuk <a href='#471B2879'>3</a>). In 2025 is er door het GI-beraad een lijst vastgesteld met de ‘relevante’ kaders voor Zicht op Nederland (zie <a href='#2A81DFAC'>Bijlage 2</a>). Dit zijn o.a. kaders die ‘dicht bij Zicht op Nederland staan’ en waar het GI-beraad iets mee moet voor de realisatie van de meerjarenvisie en het functioneren van het ecosysteem. Ook staan er kaders in de lijst die verder van het GI-beraad afstaan, maar ook relevant zijn, bijvoorbeeld omdat ZoN zich eraan moet houden. Het gaat hier dan vooral om meer generieke kaders. 
+Een essentieel onderdeel van het realiseren van de visie is het werken op basis van kaders (zie Hoofdstuk <a href='#471B2879'>3</a>). In 2025 is er door het GI-beraad een lijst vastgesteld met de ‘relevante’ kaders voor Zicht op Nederland (zie <a href='#2A81DFAC'>Bijlage 2</a>). Dit zijn o.a. kaders die ‘dicht bij Zicht op Nederland staan’ en waar het GI-beraad iets mee moet voor de realisatie van de meerjarenvisie en het functioneren van het ecosysteem. Ook staan er kaders in de lijst die verder van het GI-beraad afstaan, maar ook relevant zijn, bijvoorbeeld omdat ZoN zich eraan moet houden. Het gaat hier dan vooral om meer generieke kaders.   
+
 Dit document is bedoeld om als handreiking te dienen en meer context te geven bij de lijst met kaders. De handreiking toont de kaders in samenhang en deelt de kaders in op basis van kenmerken. Het document biedt op deze manier overzicht van het speelveld en kan dienen als ingang naar relevante informatie. <span style='background-color: yellow;'> </span>  
 
 Dit document gaat niet over:  
