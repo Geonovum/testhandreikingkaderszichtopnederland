@@ -1,9 +1,9 @@
 // zie: https://geonovum.github.io/handleiding-tooling/ReSpec/ReSpec-publiceren/
 var respecConfig =
 {
-  title: "Test Handreiking kaders Zicht op Nederland",
+  title: "Handreiking kaders Zicht op Nederland",
   shortName: "testhandreikingkaderszichtopnederland",
-  pubDomain: "geen",
+  pubDomain: "Nederlandse Geo-informatie Infrastructuur",
   specStatus: "ld",
   specType: "hr",
   license: "cc-by",
@@ -16,22 +16,12 @@ var respecConfig =
   canonicalURI: "https://docs.geostandaarden.nl/geen/testhandreikingkaderszichtopnederland/",
   authors: [
     {
-      name: "Werkspoor kaders",
-      company: "Geonovum",
-      companyURL: "https://www.geonovum.nl/"
-    },
-    {
       name: "Begeleidingsgroep kaders Zicht op Nederland",
       company: "onder leiding van Geonovum",
       companyURL: "https://www.geonovum.nl/"
     }
   ],
   editors: [
-    {
-      name: "Werkspoor kaders",
-      company: "Geonovum",
-      companyURL: "https://www.geonovum.nl/"
-    },
     {
       name: "Begeleidingsgroep kaders Zicht op Nederland",
       company: "onder leiding van Geonovum",
