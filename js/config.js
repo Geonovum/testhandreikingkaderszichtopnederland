@@ -12,6 +12,7 @@ var respecConfig =
   previousPublishDate: "2026-04-02",
   previousPublishVersion: "1.0.0",
   previousMaturity: "def",
+  prevVersion: "https://github.com/Geonovum/zon-kaderstelling/raw/main/HandreikingZoNEcosysteem-2026.pdf",
   edDraftURI: "https://geonovum.github.io/testhandreikingkaderszichtopnederland/",
   canonicalURI: "https://docs.geostandaarden.nl/ngii/testhandreikingkaderszichtopnederland/",
   authors: [
