@@ -3,9 +3,12 @@
 De informatie in deze bijlage is gericht op het actualisatieproces rondom kaders. Als je geïnteresseerd bent in de inhoudelijke beschrijving van de kaders, is dit proces minder van belang.   
 
 De kaders voor Zicht op Nederland worden bijgehouden door Geonovum in opdracht van het GI-beraad. Daarvoor is het van belang om als ecosysteem actief te monitoren op de actuele lijst met kaders (<a href='#2A81DFAC'>Bijlage 2</a>) en daarbij tegelijkertijd melding te maken van knelpunten in deze kaders of kaders die ontbreken. Hiervoor is het volgende proces ingericht:  
-<figure id='d6aGbDaA'><img src='media/image16.png' alt='Stroomdiagram van het actualisatieproces van kaders voor Zicht op Nederland, met alle stappen voor het aanpassen van de handreiking en kaders. ' style='width: 100%;'></img>
-<figcaption>Actualisatieproces kaders voor Zicht op Nederland</figcaption></figure>
-
+<figure id='d6agBDAA'>
+  <a href='media/image16.png' target='_blank' rel='noopener noreferrer'>
+    <img src='media/image16.png' alt='Stroomdiagram van het actualisatieproces van kaders voor Zicht op Nederland, met alle stappen voor het aanpassen van de handreiking en kaders.' style='width: 100%;'>
+  </a>
+  <figcaption>Actualisatieproces kaders voor Zicht op Nederland</figcaption>
+</figure>
 
 De lijst met kaders, en deze handreiking die de kaders in samenhang toelicht, vormen de basis voor het gehele ZoN-ecosysteem. Niet overal is een kader voor en ook kunnen er kaders zijn die knellen. Daarom is er ook een lijst met missende en knellende kaders vastgesteld. De huidige lijst bevat kaders die vanaf 2025 zijn gemeld en na beoordeling op de lijst zijn geplaatst. Deze lijst kan je hier downloaden: <a href='https://github.com/Geonovum/zon-kaderstelling/raw/main/OverzichtMissendeKnellendeKadersZoN-2026_v1.1.zip' target='_blank'>Lijst met missende en knellende kaders</a>.  
 
